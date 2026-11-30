@@ -4351,7 +4351,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum ligero de rápida absorción para piel grasa o mixta que ayuda a minimizar la apariencia de los poros, mejorar la textura irregular y equilibrar el exceso de grasa sin deshidratar. Uso mañana y noche. Ingredientes claves: niacinamida, extracto de flor de camelia y extractos botánicos.",
     "imagen": "img/skink/MEDICUBE1.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -5173,7 +5173,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum potenciador con alto contenido de glutatión que ilumina la piel, ayuda a atenuar manchas y pigmentación y suaviza la apariencia de líneas de expresión. Diseñado para usarse con los dispositivos de la marca, aunque es apto para uso diario. Ingredientes claves: Glutatión, niacinamida, adenosina, fermento de lactobacilos, colágeno.",
     "imagen": "img/skink/MEDICUBE19.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5344,7 +5344,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Esta mascarilla de gel será tu aliado ideal para disminuir visiblemente la apariencia de manchas oscuras e hiperpigmentación, incluyendo las que se encuentran en las capas más profundas de la piel. Ingredientes claves: Niacinamida, cúrcuma, retinol, ceramida, colágeno.",
     "imagen": "img/skink/MEDICUBE33.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5970,7 +5970,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema de textura acuosa que se absorbe fácilmente y aporta hidratación duradera con acabado jugoso; ayuda a suavizar la apariencia de la piel y a unificar el tono. Funciona bien debajo del protector solar y el maquillaje. Para piel normal, mixta o seca. Ingredientes claves: PDRN de salmón, complejo de ácido hialurónico, niacinamida, ceramidas, péptidos, pantenol.",
     "imagen": "img/skink/MEDICUBE25.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -8197,7 +8197,7 @@
     "categoria": "Sets y Kits",
     "descripcion": "Kit de viaje con la rutina completa de la línea Centella en 5 productos de tamaño mini: Centella Light Cleansing Oil, Centella Ampoule Foam, Centella Toning Toner, Centella Ampoule y Centella Soothing Cream. Ideal para viajar o probar la línea.",
     "imagen": "img/skink/SKIN1004-7.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -12276,7 +12276,7 @@
     "categoria": "Contorno de Ojos",
     "descripcion": "Crema para el contorno de ojos, enriquecida con ingredientes iluminadores y revitalizantes como la adenosina y la niacinamida. La urea proporciona una hidratación constante. Ofrece un doble efecto: antiarrugas y lifting instantáneo para combatir los signos del envejecimiento. Ingredientes claves: Ácido cítrico, extracto de onagra, ácido hialurónico, ceramidas, ácido esteárico.",
     "imagen": "img/skink/NINE04.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
