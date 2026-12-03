@@ -540,6 +540,7 @@
     "video": "img/videos/TOCOBO48.mp4",
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Protector solar",
     "momento": "mañana",
     "piel": [
@@ -985,6 +986,7 @@
     ],
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "resumen": "Bruma capilar que protege del calor hasta 230 °C y deja el cabello suave y con brillo, aroma My Default."
   },
   {
@@ -1068,6 +1070,7 @@
     "video": "img/videos/Tocobo67.mp4",
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Protector solar",
     "momento": "mañana",
     "piel": [
@@ -2376,6 +2379,7 @@
     "video": "img/videos/Anua4.mp4",
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Limpiador",
     "momento": "ambos",
     "piel": [
@@ -2503,6 +2507,7 @@
     "ficha": "img/fichas/ANUA16.png",
     "mas_vendido": true,
     "preventa": false,
+    "restock": true,
     "paso": "Serum",
     "momento": "ambos",
     "piel": [
@@ -3097,6 +3102,7 @@
     "video": "img/videos/Anua35.mp4",
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Esencia",
     "momento": "ambos",
     "piel": [
@@ -5094,6 +5100,7 @@
     "ficha": "img/fichas/MEDICUBE60.png",
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Serum",
     "momento": "ambos",
     "piel": [
@@ -5805,6 +5812,7 @@
     ],
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Serum",
     "momento": "ambos",
     "piel": [
@@ -6745,6 +6753,7 @@
     ],
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "ficha": "img/fichas/MEDICUBE94.png",
     "video": "img/videos/MEDICUBE94.mp4",
     "paso": "Tratamiento puntual",
@@ -9204,6 +9213,7 @@
     "ficha": "img/fichas/DR-ALTHEA16.jpg",
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Serum",
     "momento": "ambos",
     "piel": [
@@ -9543,6 +9553,7 @@
     "video": "img/videos/DR-ALTHEA1.mp4",
     "mas_vendido": true,
     "preventa": false,
+    "restock": true,
     "paso": "Hidratante",
     "momento": "ambos",
     "piel": [
@@ -10898,6 +10909,7 @@
     ],
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Contorno de ojos",
     "momento": "ambos",
     "piel": [
@@ -12066,6 +12078,7 @@
     "video": "img/videos/KAHI-01.mp4",
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Hidratante",
     "momento": "ambos",
     "piel": [
@@ -12634,6 +12647,7 @@
     ],
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Serum",
     "momento": "noche",
     "piel": [
@@ -12893,6 +12907,7 @@
     ],
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Serum",
     "momento": "ambos",
     "piel": [
@@ -13263,6 +13278,7 @@
     "video": "img/videos/Dr-Melaxin04.mp4",
     "mas_vendido": false,
     "preventa": false,
+    "restock": true,
     "paso": "Exfoliante",
     "momento": "noche",
     "piel": [
@@ -13478,6 +13494,7 @@
     "video": "img/videos/DR-ALTHEA27.mp4",
     "mas_vendido": true,
     "preventa": false,
+    "restock": true,
     "resumen": "Set de viaje de la línea 345 (bruma, sérum y crema) que calma, hidrata y fortalece la barrera de la piel."
   },
   {

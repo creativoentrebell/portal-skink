@@ -23,6 +23,7 @@
   --badge-out: #c0392b;
   --badge-best: #8a7362;
   --badge-preventa: #5f8a6b;
+  --badge-restock: #3f6f8f;
   --radius: 12px;
   --shadow: 0 2px 12px rgba(46,37,32,0.08);
   --shadow-hover: 0 8px 28px rgba(46,37,32,0.15);
@@ -238,6 +239,7 @@ main { min-height: 70vh; padding: 26px 24px 70px; }
 .badge { font-size: 9px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 7px; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; line-height: 1; }
 .badge-agotado { background: #fdecea; color: var(--badge-out); }
 .badge-nuevo { background: #fef6e4; color: var(--badge-new); }
+.badge-restock { background: #e6eff5; color: var(--badge-restock); }
 .badge-vendidos { background: var(--beige); color: var(--badge-best); }
 .badge-combo { background: var(--white); color: var(--taupe-dark); border: 1px solid var(--taupe); }
 .badge-preventa { background: #eaf3ec; color: var(--badge-preventa); font-size: 11.5px; padding: 5px 10px; letter-spacing: 0.07em; }
@@ -1749,7 +1751,8 @@ function badgesHTML(p){
   let b = '';
   if (isMasVendido(p)) b += '<span class="badge badge-vendidos">Más vendidos</span>';
   if (p.agotado) b += '<span class="badge badge-agotado">Agotado</span>';
-  if (p.nuevo) b += '<span class="badge badge-nuevo">Nuevo</span>';
+  if (p.nuevo && !p.agotado) b += '<span class="badge badge-nuevo">Nuevo</span>';
+  if (p.restock && !p.agotado) b += '<span class="badge badge-restock">Restock</span>';
   if (p.preventa) b += '<span class="badge badge-preventa">Preventa</span>';
   if (p.combo) b += '<span class="badge badge-combo">Combo</span>';
   return b;
