@@ -558,8 +558,7 @@
         "nombre": "Ácido madecásico + asiaticósido",
         "funcion": "Calman y fortalecen la barrera"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "TOCOBO49",
@@ -985,9 +984,8 @@
       "Capilar"
     ],
     "mas_vendido": false,
-    "preventa": true,
-    "resumen": "Bruma capilar que protege del calor hasta 230 °C y deja el cabello suave y con brillo, aroma My Default.",
-    "oculto": true
+    "preventa": false,
+    "resumen": "Bruma capilar que protege del calor hasta 230 °C y deja el cabello suave y con brillo, aroma My Default."
   },
   {
     "id": "TOCOBO65",
@@ -1088,8 +1086,7 @@
         "nombre": "Ácido madecásico + asiaticósido",
         "funcion": "Calman y fortalecen la barrera"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "MIXSOON1",
@@ -2378,7 +2375,7 @@
     "ficha": "img/fichas/ANUA4.png",
     "video": "img/videos/Anua4.mp4",
     "mas_vendido": false,
-    "preventa": true,
+    "preventa": false,
     "paso": "Limpiador",
     "momento": "ambos",
     "piel": [
@@ -2402,8 +2399,7 @@
         "nombre": "Zinc PCA",
         "funcion": "Ayuda a controlar la grasa"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "ANUA5",
@@ -2525,8 +2521,7 @@
         "nombre": "4 % TXA",
         "funcion": "Atenúa manchas oscuras"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "ANUA2",
@@ -3132,8 +3127,7 @@
         "nombre": "Cápsulas de aceite",
         "funcion": "Dejan un brillo jugoso sin pegajosidad"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "ANUA36",
@@ -5090,7 +5084,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum iluminador con microcápsulas que liberan escualano y ácido tióctico al masajearlo sobre la piel. Enfocado en manchas, hiperpigmentación, piel apagada y tono irregular; también calma la irritación, refina la textura y apoya la barrera de hidratación. Ingredientes claves: ácido kójico, cúrcuma, niacinamida y vitamina E.",
     "imagen": "img/skink/MEDICUBE60.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -5127,8 +5121,7 @@
         "nombre": "Cápsulas de escualano y ácido tióctico",
         "funcion": "Hidratan y apoyan la barrera"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "MEDICUBE19",
@@ -5803,7 +5796,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum intensivo en viales de un solo uso, inspirados en las gotas para los ojos, para una concentración estable en cada aplicación. Enfocado en la pérdida de firmeza, la resequedad, la piel apagada y el tono irregular; se absorbe con mínimo residuo. Ingredientes claves: PDRN de salmón, colágeno de 285 Da, glutatión, extracto de hueva de salmón, ácido hialurónico y elastina.",
     "imagen": "img/skink/MEDICUBE31.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5840,8 +5833,7 @@
         "nombre": "Elastina",
         "funcion": "Ayuda a la firmeza"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "MEDICUBE51",
@@ -6746,7 +6738,7 @@
     "categoria": "Hidratación",
     "descripcion": "Bálsamo multiusos en barra para rostro y cuerpo que se derrite sobre la piel sin sensación pegajosa ni pesada, fácil de reaplicar durante el día. Pensado para zonas que lucen hundidas como ojeras, pómulos y líneas de expresión, ayudando con la resequedad, arrugas y líneas finas. Ingredientes claves: Volufiline, PDRN, NAD, cafeína, colágeno, péptidos, retinol y vitamina E.",
     "imagen": "img/skink/MEDICUBE94.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad"
@@ -6783,8 +6775,7 @@
         "funcion": "Ayuda con las líneas finas"
       }
     ],
-    "advertencia": "Lleva retinol: puedes usarlo de mañana y de noche, pero empieza poco a poco y suspende si notas rojez, ardor o descamación. Si tu piel es sensible, pruébalo primero en una zona pequeña. Usa protector solar de día y no se recomienda en embarazo ni lactancia.",
-    "oculto": true
+    "advertencia": "Lleva retinol: puedes usarlo de mañana y de noche, pero empieza poco a poco y suspende si notas rojez, ardor o descamación. Si tu piel es sensible, pruébalo primero en una zona pequeña. Usa protector solar de día y no se recomienda en embarazo ni lactancia."
   },
   {
     "id": "MEDICUBE95",
@@ -9212,7 +9203,7 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA16.jpg",
     "mas_vendido": false,
-    "preventa": true,
+    "preventa": false,
     "paso": "Serum",
     "momento": "ambos",
     "piel": [
@@ -9237,8 +9228,7 @@
         "nombre": "Complejo MELACUT",
         "funcion": "Calma la piel y mejora la textura"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "DR-ALTHEA25",
@@ -9552,7 +9542,7 @@
     "ficha": "img/fichas/DR-ALTHEA1.png",
     "video": "img/videos/DR-ALTHEA1.mp4",
     "mas_vendido": true,
-    "preventa": true,
+    "preventa": false,
     "paso": "Hidratante",
     "momento": "ambos",
     "piel": [
@@ -9579,8 +9569,7 @@
         "nombre": "Ceramidas",
         "funcion": "Fortalecen la barrera"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "DR-ALTHEA21",
@@ -10902,7 +10891,7 @@
     "categoria": "Contorno de Ojos",
     "descripcion": "Crema para contorno de ojos con aplicador vibratorio de 12.000 vibraciones por minuto que ayuda a la absorción. Ayuda a reafirmar y levantar la zona, iluminar ojeras y piel apagada, e hidratar para disminuir la apariencia de resequedad y líneas finas. Sin fragancia; se masajea con movimientos circulares. Ingredientes claves: complejo PDRN (Cica Reedle, PDRN vegetal de ginseng y Gold Collagen PDRN), ceramidas, ácido hialurónico, elastina, ácido tranexámico, glutatión y niacinamida.",
     "imagen": "img/skink/VT-COS23.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Contorno de Ojos"
@@ -10937,8 +10926,7 @@
         "nombre": "Niacinamida",
         "funcion": "Ilumina las ojeras"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "APLB-01",
@@ -12106,8 +12094,7 @@
         "nombre": "Regaliz",
         "funcion": "Da luz al tono opaco"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "KAHI-02",
@@ -12637,7 +12624,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum para líneas finas, arrugas, falta de firmeza, piel apagada y deshidratada; ideal para piel seca, normal o madura. Ayuda a una piel visiblemente más lisa, hidratada y firme en frente, contorno de ojos, boca y cuello. Contiene retinol: usar de noche, empezando 2 a 3 veces por semana, sin combinar con otros retinoides ni peelings fuertes. Ingredientes claves: Hyper PDRN, Ribbon Collagen, retinol, elastina, niacinamida, ceramida NP y adenosina.",
     "imagen": "img/skink/CENTELLIAN24-07.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -12677,8 +12664,7 @@
         "funcion": "Unifica el tono y da luz"
       }
     ],
-    "advertencia": "Lleva vitamina A: úsalo solo de noche, empieza 2 o 3 noches por semana y usa protector solar al día siguiente. No se recomienda en embarazo ni lactancia.",
-    "oculto": true
+    "advertencia": "Lleva vitamina A: úsalo solo de noche, empieza 2 o 3 noches por semana y usa protector solar al día siguiente. No se recomienda en embarazo ni lactancia."
   },
   {
     "id": "CENTELLIAN24-08",
@@ -12900,7 +12886,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum altamente concentrado de textura acuosa que ayuda a controlar el exceso de sebo y los poros, para una piel de apariencia más lisa. Se absorbe rápido sin sensación pegajosa y cuenta con prueba de irritación en piel sensible. Ingredientes claves: niacinamida, ácido tranexámico, glutatión, ácido hialurónico y escualano.",
     "imagen": "img/skink/JUMI-05.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación"
@@ -12935,8 +12921,7 @@
         "nombre": "Centella asiática y verdolaga",
         "funcion": "Calman la piel"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "SUNGBOON-01",
@@ -13309,8 +13294,7 @@
         "funcion": "Da luz a la piel"
       }
     ],
-    "advertencia": "Exfolia: úsalo de noche, empieza día de por medio y usa protector solar al día siguiente.",
-    "oculto": true
+    "advertencia": "Exfolia: úsalo de noche, empieza día de por medio y usa protector solar al día siguiente."
   },
   {
     "id": "LILYEVE-01",
@@ -13493,9 +13477,8 @@
     "ficha": "img/fichas/DR-ALTHEA27.png",
     "video": "img/videos/DR-ALTHEA27.mp4",
     "mas_vendido": true,
-    "preventa": true,
-    "resumen": "Set de viaje de la línea 345 (bruma, sérum y crema) que calma, hidrata y fortalece la barrera de la piel.",
-    "oculto": true
+    "preventa": false,
+    "resumen": "Set de viaje de la línea 345 (bruma, sérum y crema) que calma, hidrata y fortalece la barrera de la piel."
   },
   {
     "id": "JUMI-07",
@@ -13570,9 +13553,8 @@
     "ficha": "img/fichas/MEDICUBE104.png",
     "video": "img/videos/MEDICUBE104.mp4",
     "mas_vendido": false,
-    "preventa": true,
-    "resumen": "Kit de viaje para el cuerpo: gel de baño (50 ml), bruma para cabello y cuerpo (30 ml) y desodorante en barra (8 g), con estuche llavero.",
-    "oculto": true
+    "preventa": false,
+    "resumen": "Kit de viaje para el cuerpo: gel de baño (50 ml), bruma para cabello y cuerpo (30 ml) y desodorante en barra (8 g), con estuche llavero."
   },
   {
     "id": "MEDICUBE100",
@@ -13805,8 +13787,7 @@
         "nombre": "Ácido hialurónico y ceramidas",
         "funcion": "Hidratan y fortalecen la barrera"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "MEDICUBE87",
@@ -14119,8 +14100,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE133.png",
     "mas_vendido": false,
-    "preventa": true,
-    "oculto": true
+    "preventa": false
   },
   {
     "id": "NIDA-05",
@@ -14139,7 +14119,7 @@
     ],
     "ficha": "img/fichas/NIDA-05.png",
     "mas_vendido": false,
-    "preventa": true,
+    "preventa": false,
     "paso": "Serum",
     "momento": "ambos",
     "piel": [
@@ -14168,8 +14148,7 @@
         "nombre": "Adenosina",
         "funcion": "Ayuda a que la piel se vea más lisa"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "DR-ALTHEA23",
@@ -14190,7 +14169,7 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA23.png",
     "mas_vendido": false,
-    "preventa": true,
+    "preventa": false,
     "paso": "Hidratante",
     "momento": "ambos",
     "piel": [
@@ -14221,8 +14200,7 @@
         "nombre": "Extracto de peonía",
         "funcion": "Antioxidante protector"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "CENTELLIAN24-13",
@@ -14241,9 +14219,8 @@
     ],
     "ficha": "img/fichas/CENTELLIAN24-13.png",
     "mas_vendido": false,
-    "preventa": true,
-    "resumen": "Set navideño con Madeca Cream Time Reverse en 80 ml y 15 ml, Time Reverse Zero de 15 ml y un estuche de regalo.",
-    "oculto": true
+    "preventa": false,
+    "resumen": "Set navideño con Madeca Cream Time Reverse en 80 ml y 15 ml, Time Reverse Zero de 15 ml y un estuche de regalo."
   },
   {
     "id": "ANUA46",
@@ -14501,9 +14478,8 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA34.png",
     "mas_vendido": false,
-    "preventa": true,
-    "resumen": "Bálsamo labial vegano que se derrite al aplicarlo e hidrata los labios secos sin sentirse pegajoso.",
-    "oculto": true
+    "preventa": false,
+    "resumen": "Bálsamo labial vegano que se derrite al aplicarlo e hidrata los labios secos sin sentirse pegajoso."
   },
   {
     "id": "Dr Reju-01",
@@ -14672,9 +14648,8 @@
     ],
     "ficha": "img/fichas/MEDICUBE101.png",
     "mas_vendido": false,
-    "preventa": true,
-    "resumen": "Desodorante en barra sin aluminio con ácido kójico que controla el olor y ayuda a unificar el tono de las axilas, aroma vainilla y pistacho.",
-    "oculto": true
+    "preventa": false,
+    "resumen": "Desodorante en barra sin aluminio con ácido kójico que controla el olor y ayuda a unificar el tono de las axilas, aroma vainilla y pistacho."
   },
   {
     "id": "MEDICUBE120",
@@ -14745,6 +14720,368 @@
       "Universal"
     ],
     "ficha": "img/fichas/BAREN-02.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "ANUA41",
+    "referencia": "ANUA41",
+    "nombre": "Niacinamide 5 TXA Brightening Pad 210ml (60 unidades)",
+    "marca": "ANUA",
+    "precio": 109000,
+    "categoria": "Tónico",
+    "descripcion": "",
+    "imagen": "img/skink/ANUA41.jpg",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Manchas e Hiperpigmentación",
+      "Brillo y Luminosidad"
+    ],
+    "ficha": "img/fichas/ANUA41.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "ANUA43",
+    "referencia": "ANUA43",
+    "nombre": "PDRN 100 Hyaluronic Acid Booster Toner 250ml",
+    "marca": "ANUA",
+    "precio": 99000,
+    "categoria": "Tónico",
+    "descripcion": "",
+    "imagen": "img/skink/ANUA43.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/ANUA43.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "ANUA40",
+    "referencia": "ANUA40",
+    "nombre": "PDRN Hyaluronic Acid Hydrating Capsule Mist 30ml",
+    "marca": "ANUA",
+    "precio": 65000,
+    "categoria": "Bruma",
+    "descripcion": "",
+    "imagen": "img/skink/ANUA40.png",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/ANUA40.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "BIODANCE8",
+    "referencia": "BIODANCE8",
+    "nombre": "Collagen Peptide Jelly Serum Mist 50ml",
+    "marca": "BIODANCE",
+    "precio": 61000,
+    "categoria": "Bruma",
+    "descripcion": "",
+    "imagen": "img/skink/BIODANCE8.jpg",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/BIODANCE8.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "BIODANCE7",
+    "referencia": "BIODANCE7",
+    "nombre": "Caviar PDRN Jelly Serum Mist 50ml",
+    "marca": "BIODANCE",
+    "precio": 61000,
+    "categoria": "Bruma",
+    "descripcion": "",
+    "imagen": "img/skink/BIODANCE7.webp",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/BIODANCE7.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "BIODANCE6",
+    "referencia": "BIODANCE6",
+    "nombre": "Collagen Peptide Eye Patches (30 unidades)",
+    "marca": "BIODANCE",
+    "precio": 75000,
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/BIODANCE6.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Contorno de Ojos",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/BIODANCE6.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "BIODANCE9",
+    "referencia": "BIODANCE9",
+    "nombre": "Caviar PDRN Eye Patches (30 unidades)",
+    "marca": "BIODANCE",
+    "precio": 75000,
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/BIODANCE9.webp",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Contorno de Ojos",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/BIODANCE9.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "VT-COS24",
+    "referencia": "VT-COS24",
+    "nombre": "PDRN Essence Stick Balm",
+    "marca": "VT COSMETICS",
+    "precio": "pendiente",
+    "categoria": "Hidratación",
+    "descripcion": "",
+    "imagen": "img/skink/VT-COS24.jpg",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/VT-COS24.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "DR-MELAXIN09",
+    "referencia": "DR-MELAXIN09",
+    "nombre": "Cemenrete Cyano Pink Spicule Serum 30ml",
+    "marca": "DR. MELAXIN",
+    "precio": 102000,
+    "categoria": "Sérum",
+    "descripcion": "",
+    "imagen": "img/skink/DR-MELAXIN09.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Brillo y Luminosidad"
+    ],
+    "ficha": "img/fichas/DR-MELAXIN09.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "DR-MELAXIN08",
+    "referencia": "DR-MELAXIN08",
+    "nombre": "Cemenrete Calcium Volume Eye Patch 60 unidades",
+    "marca": "DR. MELAXIN",
+    "precio": 82000,
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/DR-MELAXIN08.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Contorno de Ojos",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/DR-MELAXIN08.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE135",
+    "referencia": "MEDICUBE135",
+    "nombre": "Kojic Acid Turmeric Retinal Eye Patch 60 unidades",
+    "marca": "MEDICUBE",
+    "precio": 82000,
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE135.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Contorno de Ojos",
+      "Manchas e Hiperpigmentación",
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/MEDICUBE135.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE131",
+    "referencia": "MEDICUBE131",
+    "nombre": "Kojic Brightening Essentials Kit",
+    "marca": "MEDICUBE",
+    "precio": 105000,
+    "categoria": "Sets y Kits",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE131.jpg",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Manchas e Hiperpigmentación",
+      "Brillo y Luminosidad"
+    ],
+    "ficha": "img/fichas/MEDICUBE131.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE125",
+    "referencia": "MEDICUBE125",
+    "nombre": "Vita A Retinal Volume Booster 15ml",
+    "marca": "MEDICUBE",
+    "precio": 79000,
+    "categoria": "Sérum",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE125.png",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/MEDICUBE125.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE122",
+    "referencia": "MEDICUBE122",
+    "nombre": "PDRN Pink Peptide Serum Mask",
+    "marca": "MEDICUBE",
+    "precio": 10900,
+    "categoria": "Mascarillas",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE122.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MEDICUBE122.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE128",
+    "referencia": "MEDICUBE128",
+    "nombre": "Hypochlorous Acid Peel Mask",
+    "marca": "MEDICUBE",
+    "precio": 18900,
+    "categoria": "Mascarillas",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE128.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Piel Sensible y Calmante",
+      "Piel Grasa y Poros"
+    ],
+    "ficha": "img/fichas/MEDICUBE128.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE123",
+    "referencia": "MEDICUBE123",
+    "nombre": "PDRN Pink Collagen Jelly Eye Mask (28 sobres)",
+    "marca": "MEDICUBE",
+    "precio": 154000,
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE123.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Contorno de Ojos",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MEDICUBE123.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "MEDICUBE124",
+    "referencia": "MEDICUBE124",
+    "nombre": "PDRN Pink Collagen Jelly Eye Mask (50 sobres)",
+    "marca": "MEDICUBE",
+    "precio": 225000,
+    "categoria": "Parches",
+    "descripcion": "",
+    "imagen": "img/skink/MEDICUBE124.jpg",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad",
+      "Contorno de Ojos",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MEDICUBE124.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "Deark-01",
+    "referencia": "Deark-01",
+    "nombre": "(Mini) Daily Defense Supple Blemish Cream Ivory Beige SPF40 PA+++ 10g",
+    "marca": "DEARK",
+    "precio": "pendiente",
+    "categoria": "Protección Solar",
+    "descripcion": "",
+    "imagen": "img/skink/Deark-01.webp",
+    "agotado": true,
+    "nuevo": true,
+    "tipos_piel": [
+      "Protección Solar",
+      "Universal"
+    ],
+    "ficha": "img/fichas/Deark-01.png",
+    "mas_vendido": false,
+    "preventa": false
+  },
+  {
+    "id": "NUMBUZIN-04",
+    "referencia": "NUMBUZIN-04",
+    "nombre": "No.1 Pantothenic B5 Hyaluronic Active Clear Mask (1 unidad)",
+    "marca": "NUMBUZIN",
+    "precio": 12900,
+    "categoria": "Mascarillas",
+    "descripcion": "",
+    "imagen": "img/skink/NUMBUZIN-04.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/NUMBUZIN-04.png",
     "mas_vendido": false,
     "preventa": false
   }
