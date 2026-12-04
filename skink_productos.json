@@ -1134,7 +1134,7 @@
     "categoria": "Primera Limpieza",
     "descripcion": "Aceite limpiador ligero que retira maquillaje, protector solar e impurezas sin dejar película grasosa ni resecar. Apto para todo tipo de piel, apoya la barrera y aporta antioxidantes de sus extractos fermentados. Ingredientes claves: soya, granada, cebada y pera fermentadas, y aceites de soya, jojoba y girasol.",
     "imagen": "img/skink/MIXSOON1.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Piel Grasa y Poros"
@@ -1642,7 +1642,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum con microespículas recubiertas de ácido hialurónico, pensado para piel sensible, que calma la irritación, mejora la elasticidad, hidrata y apoya la barrera. Se aplica después del tónico con suaves toques; hacer prueba de parche antes del primer uso. Ingredientes claves: Centella asiática (madecasósido, asiaticósido), péptidos, adenosina, ácido hialurónico, niacinamida.",
     "imagen": "img/skink/MIXSOON35.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -1955,7 +1955,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Esta mascarilla de extracto de bífida repone la humedad de la piel y ayuda a eliminar las células muertas viejas de la piel para mantener el tono de la piel limpio, lo que ayuda a mejorar la salud de la piel debilitada. Ingredientes claves: Pantenol, fermento de bífida.",
     "imagen": "img/skink/MIXSOON21.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda"
@@ -2402,7 +2402,7 @@
     "categoria": "Segunda Limpieza",
     "descripcion": "Limpiador facial en espuma cremosa y ligera que retira los residuos sin resecar, ayuda a mantener el equilibrio de hidratación y a controlar la grasa. Se usa como segundo paso después del aceite limpiador. Baja irritación y sin fragancia, para todo tipo de piel. Ingredientes claves: Ácido hialurónico (8 tipos), glicerina, pantenol, PCA de zinc.",
     "imagen": "img/skink/ANUA4.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -2532,7 +2532,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum formulado con un 10% de Niacinamida, 4% de Ácido Tranexámico y 2% de Arbutina, ideal para quienes desean aclarar todo tipo de manchas y unificar el tono de la piel, logrando una piel hidratada y luminosa. La Niacinamida al 10% ayuda a fortalecer la barrera de la piel y mejorar su textura.",
     "imagen": "img/skink/ANUA16.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -4229,7 +4229,7 @@
     "categoria": "Tónico",
     "descripcion": "Un tónico compuesto por Ácido Hialurónico y AHA, BHA, PHA que ofrece una hidratación profunda con exfoliación y cuidado de los poros. Fórmula 2 en 1 para controlar el exceso de grasa y cuidar los poros. Ingredientes claves: Niacinamida, ácido citrico, aceite de romero, pantenol, berenjena.",
     "imagen": "img/skink/MEDICUBE58.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4648,7 +4648,7 @@
     "categoria": "Protección Solar",
     "descripcion": "El Zero Pore Moisture Sun Serum de Medicube combina lo mejor de un protector solar y un sérum hidratante en una fórmula ultraligera y no pegajosa. Proporciona hidratación intensa y calma inmediata, mientras regula el exceso de sebo y protege eficazmente contra los rayos UV. Ingredientes claves: Niacinamida, extracto hoja de Melia, pantenol, extracto de berenjena, semilla de jojoba, cúrcuma.",
     "imagen": "img/skink/MEDICUBE54.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4955,7 +4955,7 @@
     "categoria": "Sérum",
     "descripcion": "Ampolla iluminadora de uso mañana y noche que ayuda a atenuar manchas y pigmentación para un tono más uniforme. Textura ligera, no pegajosa y de rápida absorción. La vitamina C puede causar un leve hormigueo; en ese caso, empezar usándola día de por medio. Ingredientes claves: Vitamina C pura (25%), derivado de vitamina C (2%), vitamina B5 (2%), ácido ferúlico, vitamina E, adenosina.",
     "imagen": "img/skink/MEDICUBE41.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5636,7 +5636,7 @@
     "categoria": "Bruma",
     "descripcion": "Esta innovadora bruma facial 3 en 1 integra la avanzada tecnología coreana para el cuidado de la piel con una selección de potentes ingredientes destinados a mejorar el aspecto general de la piel. Infundido con glutatión para iluminar la piel y tonificarla. Ingredientes claves: ADN de salmón (PDRN), glutatión, niacinamida, adenosina, agua de rosa damascena y péptidos.",
     "imagen": "img/skink/MEDICUBE71.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5837,7 +5837,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum intensivo en viales de un solo uso, inspirados en las gotas para los ojos, para una concentración estable en cada aplicación. Enfocado en la pérdida de firmeza, la resequedad, la piel apagada y el tono irregular; se absorbe con mínimo residuo. Ingredientes claves: PDRN de salmón, colágeno de 285 Da, glutatión, extracto de hueva de salmón, ácido hialurónico y elastina.",
     "imagen": "img/skink/MEDICUBE31.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -6687,7 +6687,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante en gel para rostro y escote que cuida la barrera de la piel; apta para todo tipo de piel. Ayuda con la resequedad, la deshidratación y la pérdida de elasticidad, dejando la piel más rellena. Textura rica pero ligera, de rápida absorción y sin sensación grasosa ni pegajosa. Ingredientes claves: 10 tipos de ácido hialurónico, cinco ceramidas y péptidos.",
     "imagen": "img/skink/MEDICUBE92.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda"
@@ -6867,7 +6867,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum diario que refina los poros y equilibra la grasa. Ayuda con poros dilatados, exceso de sebo, textura áspera y pérdida de firmeza alrededor de los poros. Textura ligera y acuosa, de rápida absorción, que deja una base no pegajosa para el maquillaje. Ingredientes claves: complejo de péptidos, ácidos AHA, BHA y PHA, niacinamida, retinal y bakuchiol.",
     "imagen": "img/skink/MEDICUBE97.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -7124,7 +7124,7 @@
     "categoria": "Sérum",
     "descripcion": "Madagascar Centella tea-trica soothing sun milk (leche solar calmante té y centella). Ingredientes claves: Extracto de centella, hojas de pino, calamina.",
     "imagen": "img/skink/SKIN1004-36.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -7186,7 +7186,7 @@
     "categoria": "Hidratación",
     "descripcion": "Un gel exfoliante que ofrece un cuidado exfoliante suave para eliminar puntos negros, puntos blancos y células muertas de la piel. La hoja de árbol de té y la celulosa proporcionan un doble efecto peeling para eliminar las impurezas de la piel. Ingredientes claves: Extracto de té verde, agua hoja de té, pantenol, ácido salicílico.",
     "imagen": "img/skink/SKIN1004-74.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -7354,7 +7354,7 @@
     "categoria": "Sérum",
     "descripcion": "Protector solar con color durazno SPF50+ PA++++ de filtros híbridos, para usar solo o bajo el maquillaje. Ilumina la piel apagada y ayuda a unificar el tono irregular, las manchas y el enrojecimiento, con un acabado ligero e hidratante. Ingredientes claves: niacinamida, ácido tranexámico, centella asiática, madecasósido y hialuronato de sodio.",
     "imagen": "img/skink/SKIN1004-37.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -7554,7 +7554,7 @@
     "categoria": "Sets y Kits",
     "descripcion": "Kit de viaje con la rutina de 4 pasos para el cuidado de los poros: Poremizing Deep Cleansing Foam (20 ml), Poremizing Clear Toner (30 ml), Poremizing Fresh Ampoule (30 ml) y Poremizing Light Gel Cream (30 ml). Pensado para poros dilatados, exceso de grasa y textura irregular.",
     "imagen": "img/skink/SKIN1004-84.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -7690,7 +7690,7 @@
     "categoria": "Tónico",
     "descripcion": "Tónico hidratante con exfoliación suave (AHA y LHA) que calma, ilumina, mejora la textura, mientras apoya la barrera de la piel. Ingredientes claves: Agua de hoja de centella asiática, ácido hialurónico, ceramida NP, ácido cítrico, ácido capriloil salicílico.",
     "imagen": "img/skink/SKIN1004-23.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -8022,7 +8022,7 @@
     "categoria": "Primera Limpieza",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-32.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -8139,7 +8139,7 @@
     "categoria": "Tónico",
     "descripcion": "Protector solar físico de uso diario SPF30 PA++++ a base de óxido de zinc no nano, pensado para piel sensible. Su fórmula ligera se extiende sin dejar rastro blanco y calma la piel mientras apoya su barrera protectora. Ingredientes claves: óxido de zinc y extracto de centella asiática.",
     "imagen": "img/skink/SKIN1004-35.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -8197,7 +8197,7 @@
     "categoria": "Sets y Kits",
     "descripcion": "Kit de viaje con la rutina completa de la línea Centella en 5 productos de tamaño mini: Centella Light Cleansing Oil, Centella Ampoule Foam, Centella Toning Toner, Centella Ampoule y Centella Soothing Cream. Ideal para viajar o probar la línea.",
     "imagen": "img/skink/SKIN1004-7.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -9377,7 +9377,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum de vitamina C de textura acuosa y no pegajosa que ilumina, ayuda con las manchas e hidrata. Su complejo Vita Boosting se basa en extracto de espino amarillo, rico en vitamina C y otras vitaminas. Ingredientes claves: extracto de espino amarillo, 3-O-etil ácido ascórbico, niacinamida, pantenol, 8 tipos de ácido hialurónico, alantoína y adenosina.",
     "imagen": "img/skink/DR-ALTHEA10.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -10164,7 +10164,7 @@
     "categoria": "Protección Solar",
     "descripcion": "Protector solar híbrido físico y químico ofrece protección solar de SPF50+ PA+++ junto con beneficios hidratantes y calmantes con ingredientes como extracto de hoja de aloe y glicerina. En una textura de crema ligera, la fórmula se absorbe rápidamente en la piel sin dejar un acabado grasoso o blanco. Ingredientes claves: Extracto de hoja de aloe, ácido esteárico, ácido sulfónico.",
     "imagen": "img/skink/COSRX3.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -11735,7 +11735,7 @@
     "categoria": "Esencia",
     "descripcion": "Esencia ligera de rápida absorción que hidrata, protege de la resequedad y mejora la textura, dejando la piel más luminosa, rellena y uniforme. Se aplica después del tónico, mañana y/o noche. Para piel seca, normal o sensible. Ingredientes claves: Filtrado de baba de caracol (97%), extracto de arroz, fermento de arroz (sake).",
     "imagen": "img/skink/KSEC-04.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -11817,7 +11817,7 @@
     "categoria": "Protección Solar",
     "descripcion": "Protector solar químico SPF50+ PA++++ con filtros de nueva generación que protege contra rayos UVA y UVB. Textura ultraligera de rápida absorción con acabado luminoso y sin rastro blanco; apto para todo tipo de piel. Ingredientes claves: extracto de brote de pino, ceramida NP, ocho péptidos, niacinamida y vitamina E.",
     "imagen": "img/skink/KSEC-06.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -13617,7 +13617,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema para cuello con aplicador gua sha integrado, pensada para mandíbula, cuello, clavícula y escote. Ayuda a mejorar la apariencia de líneas finas y líneas horizontales del cuello y a que la piel luzca más firme; textura ligera y no pegajosa para masajear hacia arriba unos cinco minutos al día. Ingredientes claves: Volufiline 5%, PDRN, colágeno, niacinamida, ácido hialurónico y retinol.",
     "imagen": "img/skink/MEDICUBE100.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad"
@@ -13745,7 +13745,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla en tela vegana para piel seca y sensible, empapada en una esencia tipo crema que nutre e hidrata intensamente y se absorbe sin dejar sensación pegajosa, dejando la piel suave y jugosa. Se deja de 10 a 15 minutos. Ingredientes claves: niacinamida, centella asiática, madecasósido, hialuronato, pantenol y ceramida NP.",
     "imagen": "img/skink/DR-ALTHEA29.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": true,
     "tipos_piel": [
       "Piel Sensible y Calmante",
@@ -14264,7 +14264,7 @@
     "categoria": "Sets y Kits",
     "descripcion": "",
     "imagen": "img/skink/CENTELLIAN24-13.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Anti-edad",
@@ -14398,7 +14398,7 @@
     "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/DR-ALTHEA31.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": true,
     "tipos_piel": [
       "Acné",
@@ -14524,7 +14524,7 @@
     "categoria": "Labial",
     "descripcion": "",
     "imagen": "img/skink/DR-ALTHEA34.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda"
@@ -14543,7 +14543,7 @@
     "categoria": "Labial",
     "descripcion": "",
     "imagen": "img/skink/Dr Reju-01.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -14731,7 +14731,7 @@
     "categoria": "Capilar",
     "descripcion": "",
     "imagen": "img/skink/MOEV-07.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": true,
     "tipos_piel": [
       "Capilar"
@@ -14917,7 +14917,7 @@
     "categoria": "Hidratación",
     "descripcion": "",
     "imagen": "img/skink/VT-COS24.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Anti-edad",
@@ -14974,7 +14974,7 @@
     "categoria": "Parches",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE135.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Contorno de Ojos",
