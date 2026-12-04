@@ -277,7 +277,7 @@
     ],
     "ficha": "img/fichas/TOCOBO32.png",
     "video": "img/videos/TOCOBO32.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -296,7 +296,7 @@
       "Piel Sensible y Calmante",
       "Protección Solar"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "ficha": "img/fichas/TOCOBO39.png",
     "video": "img/videos/TOCOBO39.mp4"
@@ -538,7 +538,7 @@
     ],
     "ficha": "img/fichas/TOCOBO48.png",
     "video": "img/videos/TOCOBO48.mp4",
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "restock": true,
     "paso": "Protector solar",
@@ -2539,7 +2539,7 @@
       "Manchas e Hiperpigmentación"
     ],
     "ficha": "img/fichas/ANUA16.png",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false,
     "restock": true,
     "paso": "Serum",
@@ -2580,7 +2580,7 @@
     ],
     "ficha": "img/fichas/ANUA2.png",
     "video": "img/videos/Anua2.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -3962,7 +3962,7 @@
     ],
     "ficha": "img/fichas/BIODANCE2.png",
     "video": "img/videos/BIODANCE2.mp4",
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "paso": "Mascarilla",
     "momento": "noche",
@@ -4111,7 +4111,7 @@
       "Manchas e Hiperpigmentación",
       "Protección Solar"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "paso": "Mascarilla",
     "momento": "noche",
@@ -4362,7 +4362,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE1.png",
     "video": "img/videos/Medicube1.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false,
     "paso": "Serum",
     "momento": "ambos",
@@ -5524,7 +5524,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE22.png",
     "video": "img/videos/Medicube22.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -5742,7 +5742,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE18.png",
     "video": "img/videos/MEDICUBE18.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false,
     "paso": "Serum",
     "momento": "ambos",
@@ -5936,7 +5936,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE21.png",
     "video": "img/videos/MEDICUBE21.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -6254,7 +6254,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE26.png",
     "video": "img/videos/Medicube26.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -6276,7 +6276,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE27.png",
     "video": "img/videos/Medicube27.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -6785,7 +6785,7 @@
     "tipos_piel": [
       "Anti-edad"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "restock": true,
     "ficha": "img/fichas/MEDICUBE94.png",
@@ -7400,7 +7400,7 @@
     "tipos_piel": [
       "Piel Sensible y Calmante"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "paso": "Protector solar",
     "momento": "mañana",
@@ -7462,7 +7462,7 @@
       "Piel Grasa y Poros",
       "Piel Sensible y Calmante"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false
   },
   {
@@ -7589,7 +7589,7 @@
       "Piel Grasa y Poros",
       "Piel Sensible y Calmante"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "paso": "Mascarilla",
     "momento": "ambos",
@@ -7900,7 +7900,7 @@
       "Piel Sensible y Calmante"
     ],
     "video": "img/videos/SKIN1004-49.mp4",
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "paso": "Protector solar",
     "momento": "mañana",
@@ -8207,7 +8207,7 @@
       "Piel Sensible y Calmante"
     ],
     "ficha": "img/fichas/SKIN1004-7.png",
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "resumen": "Kit de viaje con 5 productos mini de la línea Madagascar Centella."
   },
@@ -8265,7 +8265,7 @@
       "Piel Sensible y Calmante",
       "Protección Solar"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "paso": "Aceite limpiador",
     "momento": "noche",
@@ -8714,7 +8714,7 @@
       "Piel Sensible y Calmante"
     ],
     "ficha": "img/fichas/SKIN1004-87.png",
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "resumen": "Kit de viaje con rutina calmante de 4 pasos para piel con granitos."
   },
@@ -9431,7 +9431,7 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA4.png",
     "video": "img/videos/DR-ALTHEA4.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -9586,7 +9586,7 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA1.png",
     "video": "img/videos/DR-ALTHEA1.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false,
     "restock": true,
     "paso": "Hidratante",
@@ -9636,7 +9636,7 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA21.png",
     "video": "img/videos/Dr-Althea21.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -12585,7 +12585,7 @@
       "Manchas e Hiperpigmentación",
       "Piel Sensible y Calmante"
     ],
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "paso": "Hidratante",
     "momento": "ambos",
@@ -14025,7 +14025,7 @@
     ],
     "ficha": "img/fichas/DR-MELAXIN01.png",
     "video": "img/videos/Dr-Melaxin01.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false,
     "paso": "Exfoliante",
     "momento": "noche",
@@ -14112,7 +14112,7 @@
     ],
     "ficha": "img/fichas/MEDICUBE105.png",
     "video": "img/videos/Medicube105.mp4",
-    "mas_vendido": true,
+    "mas_vendido": false,
     "preventa": false
   },
   {
@@ -14480,7 +14480,7 @@
       "Hidratación Profunda"
     ],
     "ficha": "img/fichas/ANUA33.png",
-    "mas_vendido": false,
+    "mas_vendido": true,
     "preventa": false,
     "destacado": true,
     "paso": "Tratamiento puntual",
