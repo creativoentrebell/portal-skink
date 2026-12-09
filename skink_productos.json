@@ -5124,7 +5124,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum iluminador con microcápsulas que liberan escualano y ácido tióctico al masajearlo sobre la piel. Enfocado en manchas, hiperpigmentación, piel apagada y tono irregular; también calma la irritación, refina la textura y apoya la barrera de hidratación. Ingredientes claves: ácido kójico, cúrcuma, niacinamida y vitamina E.",
     "imagen": "img/skink/MEDICUBE60.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -5278,7 +5278,7 @@
     "categoria": "Hidratación",
     "descripcion": "Este producto se centra en mejorar la luminosidad y elasticidad de la piel. Esta crema contiene un 99,4% de glutatión puro, un potente antioxidante que ayuda a igualar el tono de la piel y a reducir las manchas oscuras, lo que proporciona a la piel un brillo radiante.",
     "imagen": "img/skink/MEDICUBE40.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5409,7 +5409,7 @@
     "categoria": "Segunda Limpieza",
     "descripcion": "Gel limpiador con fórmula que limpia profundamente, apoya la regeneración y repara la barrera de la piel, mientras hidrata intensamente, mejora textura y tono, promueve regeneración celular. Ingredientes claves: Extracto de fruta, ácido hialurónico, PDRN de salmón, niacinamida, pantenol.",
     "imagen": "img/skink/MEDICUBE35.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -5536,7 +5536,7 @@
     "categoria": "Tónico",
     "descripcion": "Un tónico lechoso enriquecido con PDRN que ayuda a que la piel hidratada y húmeda adquiera un brillo rosado. Hace que brille la piel y se enfoca en el tono desigual, el péptido ayuda a mejorar la elasticidad de la piel, logra una piel suave con una tez saludable, mejora el brillo y la firmeza de la piel. Ingredientes claves: Niacinamida, extracto de arroz, pantenol, centella asiática, extracto de fruta, ceramida.",
     "imagen": "img/skink/MEDICUBE59.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5733,7 +5733,7 @@
     "categoria": "Sérum",
     "descripcion": "Ampolla antienvejecimiento enriquecida con PDRN de salmón, complejo de colágeno de salmón y péptidos mejora la elasticidad de la piel, atenúa las imperfecciones y reduce la pigmentación de melanina. La ampolla es hipoalergénica y segura para usar en pieles sensibles. Ingredientes claves: Ácido acrílico, extracto de cúrcuma, colágeno hidrolizado, péptidos.",
     "imagen": "img/skink/MEDICUBE18.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -6920,7 +6920,7 @@
     "categoria": "Capilar",
     "descripcion": "Sérum para el cuero cabelludo sin enjuague que ayuda a que el cabello luzca más grueso y con más densidad. Calma el cuero cabelludo estresado y ayuda con raíces débiles, descamación y cabello sin volumen. Textura ligera y no grasosa con sensación refrescante; incluye un aplicador tipo gua sha para masajear. Ingredientes claves: romero, PDRN y cafeína.",
     "imagen": "img/skink/MEDICUBE98.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Capilar"
@@ -8022,7 +8022,7 @@
     "categoria": "Primera Limpieza",
     "descripcion": "",
     "imagen": "img/skink/SKIN1004-32.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -8139,7 +8139,7 @@
     "categoria": "Tónico",
     "descripcion": "Protector solar físico de uso diario SPF30 PA++++ a base de óxido de zinc no nano, pensado para piel sensible. Su fórmula ligera se extiende sin dejar rastro blanco y calma la piel mientras apoya su barrera protectora. Ingredientes claves: óxido de zinc y extracto de centella asiática.",
     "imagen": "img/skink/SKIN1004-35.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -9237,7 +9237,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum de alta concentración de niacinamida y zinc que unifica e ilumina la piel apagada o irregular, ayuda a reducir manchas, refinar la textura, regular el sebo y calmar la irritación. Textura ligera de rápida absorción, apta para todo tipo de piel, incluida la sensible. Ingredientes claves: niacinamida 15%, zinc PCA y complejo Melacut.",
     "imagen": "img/skink/DR-ALTHEA16.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -9377,7 +9377,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum de vitamina C de textura acuosa y no pegajosa que ilumina, ayuda con las manchas e hidrata. Su complejo Vita Boosting se basa en extracto de espino amarillo, rico en vitamina C y otras vitaminas. Ingredientes claves: extracto de espino amarillo, 3-O-etil ácido ascórbico, niacinamida, pantenol, 8 tipos de ácido hialurónico, alantoína y adenosina.",
     "imagen": "img/skink/DR-ALTHEA10.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -9777,7 +9777,7 @@
     "categoria": "Protección Solar",
     "descripcion": "Protector solar SPF50+ PA++++ con tono verde que neutraliza el enrojecimiento y aporta luminosidad; también sirve como prebase de maquillaje. Textura ligera, no grasosa ni pegajosa, sin residuo blanco. Vegano. Ingredientes claves: Trufa blanca con vitamina E, centella asiática, niacinamida, agua de árbol de té, ácido hialurónico, dióxido de titanio.",
     "imagen": "img/skink/D-ALBA4.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -9797,7 +9797,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema ligera de rápida absorción y no grasosa que aporta luminosidad, hidrata en profundidad, unifica el tono y apoya la elasticidad, con un suave aroma cítrico. Apta para todo tipo de piel, incluso sensible. Ingredientes claves: Trufa blanca italiana, vitamina C, glutatión, cápsulas de vitaminas E y K con ceramidas veganas, espino amarillo, niacinamida.",
     "imagen": "img/skink/D-ALBA5.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -9846,7 +9846,7 @@
     "categoria": "Hidratación",
     "descripcion": "Producto facial vegano 2 en 1 con un sérum acuoso que hidrata y calma y una crema intensa que nutre y reafirma. Se pueden usar juntos o por separado para ajustar la consistencia a lo que la piel necesita cada día. No comedogénico, para todo tipo de piel. Ingredientes claves: Trufa blanca del Piamonte con vitamina E, ceramida NP, centella asiática, pantenol, colágeno vegano.",
     "imagen": "img/skink/D-ALBA8.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -10226,7 +10226,7 @@
     "categoria": "Capilar",
     "descripcion": "Un tratamiento de salón diseñado para reparar instantáneamente todo tipo de cabello dañado. Rellena los enlaces rotos y cubre el cabello con aceites vegetales para retener la humedad. Su textura sedosa en crema se absorbe rápidamente dejando el cabello suave, brillante y sin encrespamiento. Ingredientes claves: Colágeno, aminoácidos, péptidos, biotina, pantenol, niacinamida.",
     "imagen": "img/skink/COSRX9.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -10248,7 +10248,7 @@
     "categoria": "Capilar",
     "descripcion": "Sérum de aceite capilar ligero que fortalece y sella las hebras dañadas, controla el frizz y aporta brillo y suavidad sin dejar residuo. Se aplica de medios a puntas sobre el cabello húmedo o seco; para cualquier nivel de daño, incluso químico. Ingredientes claves: PEPTIDE-132 (tripéptido-132), vitamina E, aceites de oliva, argán, camelia, jojoba, salvado de arroz, macadamia y semilla de uva.",
     "imagen": "img/skink/COSRX7.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -10937,7 +10937,7 @@
     "categoria": "Contorno de Ojos",
     "descripcion": "Crema para contorno de ojos con aplicador vibratorio de 12.000 vibraciones por minuto que ayuda a la absorción. Ayuda a reafirmar y levantar la zona, iluminar ojeras y piel apagada, e hidratar para disminuir la apariencia de resequedad y líneas finas. Sin fragancia; se masajea con movimientos circulares. Ingredientes claves: complejo PDRN (Cica Reedle, PDRN vegetal de ginseng y Gold Collagen PDRN), ceramidas, ácido hialurónico, elastina, ácido tranexámico, glutatión y niacinamida.",
     "imagen": "img/skink/VT-COS23.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Contorno de Ojos"
@@ -11583,7 +11583,7 @@
     "categoria": "Capilar",
     "descripcion": "Tratamiento para el cabello seco, con ingredientes que son excelentes para las puntas abiertas. Logra transformar un cabello dañado y partido, en uno suave y sedoso. Ayuda a reconstruir el cabello para que se vea suave, brillante y sin frizz. Ingredientes claves: Colágeno, queratina, proteína de trigo, extracto de arroz.",
     "imagen": "img/skink/ELI-08.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -11627,7 +11627,7 @@
     "categoria": "Capilar",
     "descripcion": "Tratamiento capilar rápido y sencillo, con resultado tipo salón, para cabello encrespado y áspero. Ingredientes claves: colágeno y proteínas.",
     "imagen": "img/skink/ELI-10.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -12171,7 +12171,7 @@
     "categoria": "Capilar",
     "descripcion": "Cabello brillante con un solo uso: hidrata y nutre el cabello dañado, dejándolo suave, brillante y sin enredos. El suave masaje de microvibración ayuda a tonificar y revitalizar el cuero cabelludo sin irritarlo. Cepillo inalámbrico ligero y compacto, fácil de usar en cualquier momento y lugar.",
     "imagen": "img/skink/MOEV-01.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Capilar"
@@ -12189,7 +12189,7 @@
     "categoria": "Capilar",
     "descripcion": "Esencia de aceite capilar nutritivo enriquecida con extracto de manzana y biotina para mejorar la elasticidad y el grosor del cabello, promoviendo su crecimiento. Formulada sin siliconas ni sulfatos potencialmente dañinos. Ingredientes clave: semilla de uva, aceite de camellia, aceite de coco, aceite de manzana, aceite de oliva, semilla de soja.",
     "imagen": "img/skink/MOEV-02.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Capilar"
@@ -12258,7 +12258,7 @@
     "categoria": "Capilar",
     "descripcion": "Set mini con Annurcatin Shampoo (50 ml) y Annurcatin Treatment (50 g) que fortalece el cabello, calma el cuero cabelludo, mejora la elasticidad y el grosor, suaviza la cutícula y reduce el frizz. Sin siliconas. Ingredientes claves: complejo Annurcatin (manzana Annurca, 22 aminoácidos y biotina), procianidina B2, proteína de trigo, niacinamida y cafeína.",
     "imagen": "img/skink/MOEV-06.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Capilar"
@@ -13373,7 +13373,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante facial de uso diario para todo tipo de piel que hidrata en profundidad dejando la piel más rellena y lisa, y ayuda a un tono más uniforme y luminoso, más firmeza y calma. Textura ligera de rápida absorción. Ingredientes claves: niacinamida, varios tipos de ácido hialurónico, colágeno hidrolizado, adenosina, centella asiática e ingredientes fermentados.",
     "imagen": "img/skink/NIDA-01.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -13727,7 +13727,7 @@
     "categoria": "Accesorios",
     "descripcion": "Dispositivo facial 7 en 1 con doble cabezal y el doble de potencia, para el cuidado de poros, firmeza y mejor absorción del skincare. Incluye los modos Booster, Air Shot, MC, Derma Shot, AI (con la app AGE-R), Dual y Mask, con seis niveles de intensidad y sensor que solo emite luz LED al contacto con la piel. Se usa después de aplicar el skincare, en sesiones de 5 a 10 minutos.",
     "imagen": "img/skink/MEDICUBE112.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [],
     "ficha": "img/fichas/MEDICUBE112.png",
@@ -13802,7 +13802,7 @@
     "categoria": "Protección Solar",
     "descripcion": "Protector solar SPF 50 de amplio espectro (UVA/UVB) con textura ligera e hidratante que se difumina sin dejar rastro blanco y se puede usar bajo el maquillaje sin hacer bolitas. Además de proteger, hidrata y fortalece la barrera, ideal para piel con pérdida de firmeza, resequedad o tono apagado. Ingredientes claves: colágeno, péptidos, centella asiática, niacinamida, ceramida NP y ácido hialurónico.",
     "imagen": "img/skink/MEDICUBE115.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Protección Solar",
@@ -14164,7 +14164,7 @@
     "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/NIDA-05.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -14731,7 +14731,7 @@
     "categoria": "Capilar",
     "descripcion": "",
     "imagen": "img/skink/MOEV-07.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Capilar"
@@ -14785,7 +14785,7 @@
     "categoria": "Tónico",
     "descripcion": "",
     "imagen": "img/skink/ANUA41.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -14936,7 +14936,7 @@
     "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/DR-MELAXIN09.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Anti-edad",
@@ -15013,7 +15013,7 @@
     "categoria": "Sérum",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE125.png",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Anti-edad"
