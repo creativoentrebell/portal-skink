@@ -2532,7 +2532,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum formulado con un 10% de Niacinamida, 4% de Ácido Tranexámico y 2% de Arbutina, ideal para quienes desean aclarar todo tipo de manchas y unificar el tono de la piel, logrando una piel hidratada y luminosa. La Niacinamida al 10% ayuda a fortalecer la barrera de la piel y mejorar su textura.",
     "imagen": "img/skink/ANUA16.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -2739,7 +2739,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante diseñada para reparar y fortalecer la barrera de la piel seca, tirante o irritada. Su fórmula con pantenol y tres tipos de ceramidas ayuda a retener la humedad y a calmar el enrojecimiento. Sin fragancia ni alcohol. Ingredientes claves: Pantenol, ceramidas NP, AP y EOP, ácido hialurónico, ectoína, extracto de centella asiática.",
     "imagen": "img/skink/ANUA8.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4870,7 +4870,7 @@
     "categoria": "Tónico",
     "descripcion": "Tónico iluminador para manchas, tono irregular y piel apagada, que además hidrata y mejora la elasticidad. Apto para piel sensible y dermatológicamente probado. Ingredientes claves: glutatión, niacinamida, alfa-arbutina, adenosina, biotina y péptidos.",
     "imagen": "img/skink/MEDICUBE69.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5056,7 +5056,7 @@
     "categoria": "Sérum",
     "descripcion": "Ampolla de vitamina C de base acuosa en presentación de tres frascos de 10 g. Ayuda a reducir la apariencia de manchas e hiperpigmentación, unificar el tono y aportar luminosidad, además de mejorar la firmeza. Hipoalergénica y libre de crueldad animal. Ingredientes claves: vitamina C (ácido ascórbico) 14,5%, alfa-bisabolol y pantenol.",
     "imagen": "img/skink/MEDICUBE24.png",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Brillo y Luminosidad",
@@ -6309,7 +6309,7 @@
     "categoria": "Sérum",
     "descripcion": "Enriquecido con un 99 % de PDRN y un rosa en gel se funde en la piel para una reparación profunda: piel firme y elástica sin sensación pegajosa. Clínicamente probado para resultados visibles. Ingredientes claves: Extracto de PDRN, colágeno, Niacinamida, ácido hialurónico, ceramidas.",
     "imagen": "img/skink/MEDICUBE80.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -11106,7 +11106,7 @@
     "categoria": "Sérum",
     "descripcion": "Producto diseñado para penetrar directamente los poros y mejorar la absorción, proporciona retinal profundamente en la piel para atacar las arrugas y los poros dilatados, promoviendo una piel más suave y firme. Ingredientes claves: Vitamina A, péptidos, niacinamida, ácido ascórbico, pantenol.",
     "imagen": "img/skink/CELI-01.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -11183,7 +11183,7 @@
     "categoria": "Sérum",
     "descripcion": "Ampolla ligera de rápida absorción, sin residuo, que ilumina el tono, calma, suaviza la textura áspera e hidrata en profundidad, además de apoyar la barrera y la elasticidad. Para todo tipo de piel. Ingredientes claves: Extracto de noni (71,77%), hialuronato de sodio, alantoína, adenosina.",
     "imagen": "img/skink/CELI-03.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -11389,7 +11389,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum iluminador que ayuda a reducir la apariencia de manchas e imperfecciones limitando la producción de melanina, y a minimizar los poros oscuros y dilatados. Se absorbe rápido sin hacer bolitas ni dejar sensación pegajosa; sin fragancia y apto para todo tipo de piel. Ingredientes claves: ácido tranexámico 3%, niacinamida 5%, Melazero V2 1% y ácido hialurónico vegetal.",
     "imagen": "img/skink/CELI-09.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -13665,7 +13665,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum reafirmante para rostro y cuello que ayuda a mejorar la apariencia de arrugas, la pérdida de firmeza, la textura áspera y el tono apagado. Fórmula ligera para uso mañana y noche, no comedogénica y sin colorantes artificiales; apta para todo tipo de piel. Ingredientes claves: NAD+, péptido EGF y colágeno.",
     "imagen": "img/skink/MEDICUBE107.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Anti-edad"
@@ -13850,7 +13850,7 @@
     "categoria": "Sérum",
     "descripcion": "Loción bifásica de tratamiento localizado para la noche: con un copito se toma el polvo rosado del fondo (sin agitar) y se aplica sobre el granito. Ayuda a absorber el exceso de grasa y a calmar las imperfecciones que están saliendo. Se enjuaga en la mañana. No comedogénica. Ingredientes claves: Calamina, centella asiática, ácido salicílico, aceite de árbol de té, óxido de zinc.",
     "imagen": "img/skink/MEDICUBE87.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Acné"
@@ -14360,7 +14360,7 @@
     "categoria": "Tónico",
     "descripcion": "",
     "imagen": "img/skink/MEDICUBE117.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Piel Grasa y Poros",
@@ -14804,7 +14804,7 @@
     "categoria": "Tónico",
     "descripcion": "",
     "imagen": "img/skink/ANUA43.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Hidratación Profunda",
