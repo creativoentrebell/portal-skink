@@ -3787,7 +3787,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema hidratante inspirada en la medicina herbal coreana (hanbang) que nutre en profundidad, refuerza la barrera cutánea y equilibra la grasa y la hidratación de la piel. Su textura es rica y cremosa y deja un brillo natural. Ideal para piel normal, seca o mixta. Ingredientes claves: Agua de salvado de arroz (29%), agua de raíz de ginseng (5%), niacinamida (2%), escualano (2%), ceramida NP.",
     "imagen": "img/skink/BEAUTY4.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda"
