@@ -3477,7 +3477,7 @@
     "categoria": "Contorno de Ojos",
     "descripcion": "Revive Eye Serum : Ginseng + Retinal (Suero revitalizante para ojos: ginseng y retinal) Sérum para el contorno de ojos que hidrata profundamente sin dejar una sensación pesada. Con una fórmula rica en ingredientes beneficiosos para la piel. Mantiene tu piel hidratada e iluminada con la vitamina E. Ingredientes claves: ácido hialurónico, ceramidas, niacinamida, extracto de ginseng, retinal.",
     "imagen": "img/skink/BEAUTY3.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -9599,7 +9599,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema calmante vegana ideal para hidratar y proteger la piel sensible. Formulada con ingredientes naturales como Centella Asiática Extract, esta crema ofrece un alivio efectivo para irritaciones y ayuda a restaurar la barrera cutánea. Ingredientes claves: Niacinamida, pantenol, ácido hialurónico, extracto de centella asiática. 345 Relief Cream (Crema de alivio 345)",
     "imagen": "img/skink/DR-ALTHEA1.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -12960,7 +12960,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum altamente concentrado de textura acuosa que ayuda a controlar el exceso de sebo y los poros, para una piel de apariencia más lisa. Se absorbe rápido sin sensación pegajosa y cuenta con prueba de irritación en piel sensible. Ingredientes claves: niacinamida, ácido tranexámico, glutatión, ácido hialurónico y escualano.",
     "imagen": "img/skink/JUMI-05.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación"
@@ -13647,7 +13647,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema para cuello con aplicador gua sha integrado, pensada para mandíbula, cuello, clavícula y escote. Ayuda a mejorar la apariencia de líneas finas y líneas horizontales del cuello y a que la piel luzca más firme; textura ligera y no pegajosa para masajear hacia arriba unos cinco minutos al día. Ingredientes claves: Volufiline 5%, PDRN, colágeno, niacinamida, ácido hialurónico y retinol.",
     "imagen": "img/skink/MEDICUBE100.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad"
@@ -13777,7 +13777,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla en tela vegana para piel seca y sensible, empapada en una esencia tipo crema que nutre e hidrata intensamente y se absorbe sin dejar sensación pegajosa, dejando la piel suave y jugosa. Se deja de 10 a 15 minutos. Ingredientes claves: niacinamida, centella asiática, madecasósido, hialuronato, pantenol y ceramida NP.",
     "imagen": "img/skink/DR-ALTHEA29.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Piel Sensible y Calmante",
