@@ -955,7 +955,7 @@ body.pv-corta .layout { grid-template-columns: minmax(0,1fr); grid-template-area
 <!-- ENCABEZADO -->
 <header>
   <div class="pv-strip"><div class="pv-strip-in">
-    <span><b>Estás en la preventa.</b><span class="largo"> Estos productos aún no han llegado y se piden aparte.</span></span>
+    <span><b>Estás en la preventa.</b><span class="largo"> Llegan pronto y se piden aparte.</span></span>
     <button type="button" data-seccion="normal">Volver al catálogo</button>
   </div></div>
   <div class="header-inner">
@@ -1004,12 +1004,12 @@ body.pv-corta .layout { grid-template-columns: minmax(0,1fr); grid-template-area
   </button>
   <section class="pv-hero" id="pvHero" style="display:none" aria-labelledby="pvHeroT">
     <div class="pv-k">Preventa</div>
-    <h2 id="pvHeroT">Estos productos aún no han llegado</h2>
-    <p>Vienen en camino y puedes apartarlos desde ya. Por eso se piden aparte de los productos que tenemos disponibles hoy. Tu asesora te confirma la fecha de llegada.</p>
+    <h2 id="pvHeroT">Prepara tu pedido con tiempo</h2>
+    <p>Queremos que tengas tus productos apenas lleguen. Elige desde ya los que necesitas y deja listo tu pedido de preventa. Va por separado de los productos disponibles hoy, y tu asesora te confirma la fecha de llegada.</p>
     <div class="pv-casos">
       <div class="pv-caso"><b>Quiero productos de la preventa</b>Agrégalos aquí. Se guardan en el carrito de preventa y envías ese pedido por WhatsApp.</div>
       <div class="pv-caso"><b>Quiero productos disponibles hoy</b>Haz ese pedido en el catálogo normal, que tiene su propio carrito.<button type="button" data-seccion="normal">Ir al catálogo normal</button></div>
-      <div class="pv-caso clave"><b>Quiero de los dos</b>Haz dos pedidos: uno de preventa y otro normal. No se pueden juntar en una sola compra.</div>
+      <div class="pv-caso clave"><b>Quiero de los dos</b>Haz dos pedidos: uno de preventa y otro normal. Van por separado porque se despachan en fechas distintas.</div>
     </div>
   </section>
   <div class="layout">
@@ -1175,7 +1175,7 @@ body.pv-corta .layout { grid-template-columns: minmax(0,1fr); grid-template-area
         <div class="pwarn" id="modalWarn" style="display:none"></div>
         <div id="modalDescWrap" style="display:none"></div>
         <div class="modal-combo" id="modalCombo" style="display:none"></div>
-        <div class="pv-modal" id="pvModal" style="display:none"><b>Producto en preventa.</b> Aún no ha llegado. Va en un pedido aparte, no se junta con los productos disponibles hoy.</div>
+        <div class="pv-modal" id="pvModal" style="display:none"><b>Producto en preventa.</b> Llega pronto y ya puedes apartarlo. Va en un pedido aparte de los productos disponibles hoy.</div>
         <div class="modal-footer">
           <div id="modalPrice" class="modal-price"></div>
           <div class="order-controls" id="orderControls">
@@ -1225,7 +1225,7 @@ body.pv-corta .layout { grid-template-columns: minmax(0,1fr); grid-template-area
     <h3 id="cartTitulo">Tu pedido</h3>
     <button onclick="closeCart()" title="Cerrar">✕</button>
   </div>
-  <div class="cart-aviso" id="cartAviso" style="display:none"><b>Solo productos de la preventa.</b> Aún no han llegado. Lo que esté disponible hoy se pide aparte, en el catálogo normal.</div>
+  <div class="cart-aviso" id="cartAviso" style="display:none"><b>Solo productos de la preventa.</b> Llegan pronto. Lo que está disponible hoy se pide aparte, en el catálogo normal.</div>
   <div class="cart-items" id="cartItems"></div>
   <div class="cart-otro" id="cartOtro" style="display:none"></div>
   <div class="cart-foot" id="cartFoot" style="display:none">
@@ -1676,7 +1676,7 @@ function renderPreventa(){
   $('pvBanner').style.display = (seccion === 'normal' && lista.length && !q && pagina === 1) ? '' : 'none';
   const marcas = [...new Set(lista.map(p => p.marca))];
   const deMarcas = marcas.length > 1 && marcas.length <= 4 ? ' de ' + marcas.slice(0, -1).join(', ') + ' y ' + marcas[marcas.length - 1] : '';
-  $('pvBannerS').textContent = `${lista.length} producto${lista.length === 1 ? '' : 's'}${deMarcas} que aún no han llegado. Se piden aparte de tu compra normal, con su propio carrito.`;
+  $('pvBannerS').textContent = `${lista.length} producto${lista.length === 1 ? '' : 's'}${deMarcas} que llegan pronto. Apártalos desde ya en un pedido aparte, con su propio carrito.`;
   const fotos = marcas.map(m => lista.find(p => p.marca === m && imgSrc(p))).concat(lista.filter(imgSrc)).filter(Boolean);
   const html = [...new Set(fotos)].slice(0, 4).map(p => `<span><img src="${esc(imgSrc(p))}" alt="" onerror="this.parentElement.remove()"></span>`).join('');
   if ($('pvFotos').dataset.h !== html){ $('pvFotos').dataset.h = html; $('pvFotos').innerHTML = html; }
@@ -3029,7 +3029,7 @@ function buildOrderMessage(){
   lines.push(SEP); lines.push('');
   if (seccion === 'preventa'){
     lines.push('*PEDIDO DE PREVENTA — ' + CATALOG_NAME.toUpperCase() + '*');
-    lines.push('Son productos que aún no han llegado. Este pedido va aparte de los productos disponibles.');
+    lines.push('Son productos de la próxima carga. Este pedido va aparte de los productos disponibles.');
   } else lines.push('*NUEVO PEDIDO — ' + CATALOG_NAME.toUpperCase() + '*');
   lines.push('Lista de precios: *' + (modo === 'mayorista' ? 'Mayorista' : 'Detal') + '*');
   lines.push(SEP); lines.push('');
