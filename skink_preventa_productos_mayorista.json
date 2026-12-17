@@ -1,0 +1,413 @@
+[
+  {
+    "id": "BIODANCE2",
+    "referencia": "BIODANCE2",
+    "nombre": "Bio-Collagen Real Deep Mask",
+    "marca": "BIODANCE",
+    "precio": 18900,
+    "categoria": "Mascarillas",
+    "descripcion": "Mascarilla de hidrogel hecha de esencia solidificada, sin tela, que se adapta al rostro y se vuelve transparente a medida que la piel absorbe la esencia. Ayuda con poros dilatados, pérdida de elasticidad y textura áspera; apta para todo tipo de piel, incluida la sensible. Se deja de 3 a 4 horas o toda la noche. Ingredientes claves: colágeno de ultra bajo peso molecular, ácido hialurónico, filtrado fermentado de galactomyces y probióticos.",
+    "imagen": "img/skink/BIODANCE2.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Anti-edad",
+      "Brillo y Luminosidad",
+      "Hidratación Profunda",
+      "Manchas e Hiperpigmentación",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/BIODANCE2.png",
+    "video": "img/videos/BIODANCE2.mp4",
+    "mas_vendido": true,
+    "preventa": true,
+    "paso": "Mascarilla",
+    "momento": "noche",
+    "piel": [
+      "Todas"
+    ],
+    "necesidades": [
+      "Hidratación",
+      "Antiedad",
+      "Grasa y poros"
+    ],
+    "resumen": "Mascarilla de hidrogel con colágeno que hidrata a fondo, mejora la elasticidad y afina la apariencia de los poros.",
+    "ingredientes": [
+      {
+        "nombre": "Colágeno de muy bajo peso molecular",
+        "funcion": "Mejora la elasticidad y afina los poros"
+      },
+      {
+        "nombre": "Ácido hialurónico oligo",
+        "funcion": "Hidrata a fondo"
+      },
+      {
+        "nombre": "Probióticos (3 tipos)",
+        "funcion": "Fortalecen la barrera de la piel"
+      },
+      {
+        "nombre": "Niacinamida",
+        "funcion": "Aporta luminosidad"
+      }
+    ]
+  },
+  {
+    "id": "BIODANCE1",
+    "referencia": "BIODANCE1",
+    "nombre": "Hydro Cera-nol Real Deep Mask 34g",
+    "marca": "BIODANCE",
+    "precio": 18900,
+    "categoria": "Mascarillas",
+    "descripcion": "Mascarilla de hidrogel hecha de esencia solidificada, sin tela, pensada para la deshidratación crónica y la barrera comprometida; ideal para piel seca o sensible. Se vuelve transparente a medida que la piel absorbe la esencia y se deja de 3 a 4 horas o toda la noche. Ingredientes claves: complejo Cera-nol (ceramidas, ácido hialurónico oligo y D-pantenol), agua glaciar y fermentado de galactomyces.",
+    "imagen": "img/skink/BIODANCE1.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda",
+      "Manchas e Hiperpigmentación",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/BIODANCE1.png",
+    "video": "img/videos/Biodance1.mp4",
+    "mas_vendido": false,
+    "preventa": true,
+    "paso": "Mascarilla",
+    "momento": "noche",
+    "piel": [
+      "Todas"
+    ],
+    "necesidades": [
+      "Hidratación",
+      "Calmante",
+      "Piel sensible"
+    ],
+    "resumen": "Mascarilla de hidrogel que calma la piel irritada o sensible y la hidrata a fondo; se deja de 3 a 4 horas o toda la noche.",
+    "ingredientes": [
+      {
+        "nombre": "Ceramidas de 5 capas",
+        "funcion": "Fortalecen la barrera de la piel"
+      },
+      {
+        "nombre": "Ácido hialurónico oligo",
+        "funcion": "Hidrata a fondo"
+      },
+      {
+        "nombre": "Pantenol",
+        "funcion": "Calma la piel"
+      },
+      {
+        "nombre": "Niacinamida",
+        "funcion": "Aporta luminosidad"
+      }
+    ]
+  },
+  {
+    "id": "MEDICUBE21",
+    "referencia": "MEDICUBE21",
+    "nombre": "PDRN Pink Collagen Capsule Cream 55g",
+    "marca": "MEDICUBE",
+    "precio": 89000,
+    "categoria": "Hidratación",
+    "descripcion": "Una crema enriquecida con cápsulas de colágeno rosa que mejora el tono desigual de la piel y aumenta la luminosidad para pieles apagadas y flácidas. Las cápsulas mantienen los efectos reafirmantes e hidratantes del PDRN hasta que se absorben en la piel, logrando un brillo máximo. Ingredientes claves: Extracto de colágeno, aceite de moringa, extracto de salmón, ceramida.",
+    "imagen": "img/skink/MEDICUBE21.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Anti-edad",
+      "Brillo y Luminosidad",
+      "Hidratación Profunda"
+    ],
+    "ficha": "img/fichas/MEDICUBE21.png",
+    "video": "img/videos/MEDICUBE21.mp4",
+    "mas_vendido": false,
+    "preventa": true
+  },
+  {
+    "id": "MEDICUBE16",
+    "referencia": "MEDICUBE16",
+    "nombre": "PDRN Pink Collagen Gel Mask 1 unidad",
+    "marca": "MEDICUBE",
+    "precio": 18900,
+    "categoria": "Mascarillas",
+    "descripcion": "Mascarilla de gel tipo gelatina que pasa de rosada a transparente a medida que la piel la absorbe. Ayuda con la elasticidad, la hidratación y la luminosidad, y calma la irritación. Se puede usar de noche o de día. Ingredientes claves: PDRN de salmón, colágeno hidrolizado, niacinamida, péptidos, adenosina, pantenol.",
+    "imagen": "img/skink/MEDICUBE16.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda",
+      "Manchas e Hiperpigmentación",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/MEDICUBE16.png",
+    "video": "img/videos/Medicube16.mp4",
+    "mas_vendido": true,
+    "preventa": true,
+    "paso": "Mascarilla",
+    "momento": "ambos",
+    "piel": [
+      "Todas"
+    ],
+    "necesidades": [
+      "Luminosidad"
+    ],
+    "resumen": "Glow inmediato para un evento.",
+    "ingredientes": [
+      {
+        "nombre": "PDRN",
+        "funcion": "Glow inmediato"
+      },
+      {
+        "nombre": "Colágeno",
+        "funcion": "Efecto rellenito y firme"
+      }
+    ]
+  },
+  {
+    "id": "MEDICUBE18",
+    "referencia": "MEDICUBE18",
+    "nombre": "PDRN Pink Peptide Serum 30ml",
+    "marca": "MEDICUBE",
+    "precio": 74000,
+    "categoria": "Sérum",
+    "descripcion": "Ampolla antienvejecimiento enriquecida con PDRN de salmón, complejo de colágeno de salmón y péptidos mejora la elasticidad de la piel, atenúa las imperfecciones y reduce la pigmentación de melanina. La ampolla es hipoalergénica y segura para usar en pieles sensibles. Ingredientes claves: Ácido acrílico, extracto de cúrcuma, colágeno hidrolizado, péptidos.",
+    "imagen": "img/skink/MEDICUBE18.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Anti-edad",
+      "Brillo y Luminosidad",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/MEDICUBE18.png",
+    "video": "img/videos/MEDICUBE18.mp4",
+    "mas_vendido": false,
+    "preventa": true,
+    "paso": "Serum",
+    "momento": "ambos",
+    "piel": [
+      "Todas"
+    ],
+    "necesidades": [
+      "Luminosidad",
+      "Antiedad"
+    ],
+    "resumen": "El sérum del glow: piel rellenita y luminosa.",
+    "ingredientes": [
+      {
+        "nombre": "PDRN",
+        "funcion": "Regeneración y glow (\"efecto salmón\")"
+      },
+      {
+        "nombre": "Péptidos",
+        "funcion": "Firmeza y elasticidad"
+      }
+    ]
+  },
+  {
+    "id": "ANUA2",
+    "referencia": "ANUA2",
+    "nombre": "Azelaic Acid 10 Hyaluron Redness Soothing Serum 30ml",
+    "marca": "ANUA",
+    "precio": 88000,
+    "categoria": "Sérum",
+    "descripcion": "Sérum ligero, no grasoso y no comedogénico que ayuda a atenuar las manchas que dejan las imperfecciones, suaviza la textura, calma la irritación, equilibra el exceso de grasa y previene los poros obstruidos, mientras hidrata. Para piel grasa, sensible o con tendencia al acné. Ingredientes claves: Ácido azelaico (10%), hialuronato de sodio, niacinamida, centella asiática, pantenol, escualano.",
+    "imagen": "img/skink/ANUA2.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Manchas e Hiperpigmentación",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/ANUA2.png",
+    "video": "img/videos/Anua2.mp4",
+    "mas_vendido": false,
+    "preventa": true
+  },
+  {
+    "id": "MEDICUBE1",
+    "referencia": "MEDICUBE1",
+    "nombre": "Zero Pore Serum 2.0 37ml",
+    "marca": "MEDICUBE",
+    "precio": 69000,
+    "categoria": "Sérum",
+    "descripcion": "Sérum ligero de rápida absorción para piel grasa o mixta que ayuda a minimizar la apariencia de los poros, mejorar la textura irregular y equilibrar el exceso de grasa sin deshidratar. Uso mañana y noche. Ingredientes claves: niacinamida, extracto de flor de camelia y extractos botánicos.",
+    "imagen": "img/skink/MEDICUBE1.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Acné",
+      "Hidratación Profunda",
+      "Manchas e Hiperpigmentación",
+      "Piel Grasa y Poros",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/MEDICUBE1.png",
+    "video": "img/videos/Medicube1.mp4",
+    "mas_vendido": false,
+    "preventa": true,
+    "paso": "Serum",
+    "momento": "ambos",
+    "piel": [
+      "Grasa",
+      "Mixta"
+    ],
+    "necesidades": [
+      "Grasa y poros",
+      "Hidratación"
+    ],
+    "resumen": "Ayuda a afinar los poros y equilibra la grasa sin quitarle hidratación a tu piel.",
+    "ingredientes": [
+      {
+        "nombre": "Extracto de limoncillo",
+        "funcion": "Calma el poro y aporta luz e hidratación"
+      },
+      {
+        "nombre": "Extracto de camelia",
+        "funcion": "Ayuda a limpiar los poros"
+      },
+      {
+        "nombre": "Extracto de canela",
+        "funcion": "Ayuda a que la piel se vea saludable"
+      }
+    ]
+  },
+  {
+    "id": "MEDICUBE27",
+    "referencia": "MEDICUBE27",
+    "nombre": "TXA Niacinamide Capsule Cream 55g",
+    "marca": "MEDICUBE",
+    "precio": 88000,
+    "categoria": "Hidratación",
+    "descripcion": "Crema iluminadora con ácido tranexámico, niacinamida, alpha-arbutina y glutatión. Unifica el tono, hidrata y mejora la textura desde el primer uso. No comedogénica y apta para piel sensible o con tendencia acneica. Ingredientes claves: Niacinamida, ácido tranexámico, pantenol, extracto de fresa, ceramida.",
+    "imagen": "img/skink/MEDICUBE27.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Acné",
+      "Hidratación Profunda",
+      "Manchas e Hiperpigmentación",
+      "Piel Sensible y Calmante"
+    ],
+    "ficha": "img/fichas/MEDICUBE27.png",
+    "video": "img/videos/Medicube27.mp4",
+    "mas_vendido": false,
+    "preventa": true
+  },
+  {
+    "id": "MEDICUBE33",
+    "referencia": "MEDICUBE33",
+    "nombre": "Kojic Acid Turmeric Brightening Gel Mask",
+    "marca": "MEDICUBE",
+    "precio": 18900,
+    "categoria": "Mascarillas",
+    "descripcion": "Esta mascarilla de gel será tu aliado ideal para disminuir visiblemente la apariencia de manchas oscuras e hiperpigmentación, incluyendo las que se encuentran en las capas más profundas de la piel. Ingredientes claves: Niacinamida, cúrcuma, retinol, ceramida, colágeno.",
+    "imagen": "img/skink/MEDICUBE33.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Anti-edad",
+      "Hidratación Profunda",
+      "Manchas e Hiperpigmentación"
+    ],
+    "ficha": "img/fichas/MEDICUBE33.png",
+    "video": "img/videos/Medicube33.mp4",
+    "mas_vendido": true,
+    "preventa": true,
+    "paso": "Mascarilla",
+    "momento": "noche",
+    "piel": [
+      "Todas"
+    ],
+    "necesidades": [
+      "Manchas",
+      "Luminosidad",
+      "Calmante"
+    ],
+    "resumen": "Mascarilla de gel refrescante que da luz a la piel apagada y ayuda a unificar el tono; se deja de 3 a 4 horas o toda la noche.",
+    "ingredientes": [
+      {
+        "nombre": "Ácido kójico",
+        "funcion": "Atenúa las manchas y el tono disparejo"
+      },
+      {
+        "nombre": "Cúrcuma",
+        "funcion": "Aporta luz y calma la piel"
+      },
+      {
+        "nombre": "Niacinamida",
+        "funcion": "Unifica el tono y suaviza la textura"
+      }
+    ]
+  },
+  {
+    "id": "MEDICUBE107",
+    "referencia": "MEDICUBE107",
+    "nombre": "EGF NAD Firming Serum 30ml",
+    "marca": "MEDICUBE",
+    "precio": 95000,
+    "categoria": "Sérum",
+    "descripcion": "Sérum reafirmante para rostro y cuello que ayuda a mejorar la apariencia de arrugas, la pérdida de firmeza, la textura áspera y el tono apagado. Fórmula ligera para uso mañana y noche, no comedogénica y sin colorantes artificiales; apta para todo tipo de piel. Ingredientes claves: NAD+, péptido EGF y colágeno.",
+    "imagen": "img/skink/MEDICUBE107.webp",
+    "agotado": false,
+    "nuevo": true,
+    "tipos_piel": [
+      "Anti-edad"
+    ],
+    "ficha": "img/fichas/MEDICUBE107.png",
+    "video": "img/videos/MEDICUBE107.mp4",
+    "mas_vendido": false,
+    "preventa": true
+  },
+  {
+    "id": "MEDICUBE60",
+    "referencia": "MEDICUBE60",
+    "nombre": "Kojic Acid Turmeric Niacinamide Serum 30ml",
+    "marca": "MEDICUBE",
+    "precio": 82000,
+    "categoria": "Sérum",
+    "descripcion": "Sérum iluminador con microcápsulas que liberan escualano y ácido tióctico al masajearlo sobre la piel. Enfocado en manchas, hiperpigmentación, piel apagada y tono irregular; también calma la irritación, refina la textura y apoya la barrera de hidratación. Ingredientes claves: ácido kójico, cúrcuma, niacinamida y vitamina E.",
+    "imagen": "img/skink/MEDICUBE60.webp",
+    "agotado": false,
+    "nuevo": false,
+    "tipos_piel": [
+      "Hidratación Profunda",
+      "Manchas e Hiperpigmentación",
+      "Piel Grasa y Poros"
+    ],
+    "ficha": "img/fichas/MEDICUBE60.png",
+    "mas_vendido": false,
+    "preventa": true,
+    "restock": true,
+    "paso": "Serum",
+    "momento": "ambos",
+    "piel": [
+      "Todas"
+    ],
+    "necesidades": [
+      "Manchas",
+      "Luminosidad"
+    ],
+    "resumen": "Sérum iluminador que atenúa las manchas y marcas y unifica el tono de la piel apagada.",
+    "ingredientes": [
+      {
+        "nombre": "Ácido kójico",
+        "funcion": "Atenúa las manchas y el tono disparejo"
+      },
+      {
+        "nombre": "Cúrcuma",
+        "funcion": "Antioxidante que aporta luz"
+      },
+      {
+        "nombre": "Niacinamida",
+        "funcion": "Unifica el tono"
+      },
+      {
+        "nombre": "Cápsulas de escualano y ácido tióctico",
+        "funcion": "Hidratan y apoyan la barrera"
+      }
+    ]
+  }
+]

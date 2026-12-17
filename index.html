@@ -719,6 +719,76 @@ footer img { height: 30px; display: block; margin: 0 auto 6px; opacity: .85; }
 .bv-go:hover { background: var(--taupe-xdark); }
 .bv-nota { font-size: 11.5px; color: var(--text-light); text-align: center; margin-top: 10px; }
 
+/* ══════════ PREVENTA (subcatálogo con carrito propio) ══════════ */
+.pv-banner { display: grid; grid-template-columns: minmax(0,1fr) auto auto; align-items: center; gap: 28px; width: 100%; max-width: 1240px; margin: 0 auto 24px; padding: 24px 28px;
+  border: none; border-radius: 14px; background: #3b2d24; color: #f4e8d8; text-align: left; cursor: pointer; transition: box-shadow .18s, background .18s; }
+.pv-banner:hover { background: #46362b; box-shadow: var(--shadow-hover); }
+.pv-banner-txt { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.pv-k { font-size: 12.5px; font-weight: 600; color: #b19b84; }
+.pv-banner-t { font-size: 27px; font-weight: 500; line-height: 1.15; letter-spacing: -.01em; color: #fff; text-wrap: balance; }
+.pv-banner-s { font-size: 14px; line-height: 1.45; color: #e2d3c1; max-width: 56ch; }
+.pv-fotos { display: flex; gap: 8px; }
+.pv-fotos span { width: 68px; height: 68px; border-radius: 10px; background: #fff; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.pv-fotos img { width: 100%; height: 100%; object-fit: contain; padding: 5px; }
+.pv-cta { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #f4e8d8; color: #2e2118; font-size: 15px; font-weight: 600; padding: 14px 22px; border-radius: 8px; white-space: nowrap; }
+.pv-cta svg { width: 16px; height: 16px; }
+.pv-strip { display: none; }
+.pv-hero { max-width: 1240px; margin: 0 auto 26px; background: #3b2d24; color: #f4e8d8; border-radius: 14px; padding: 28px 30px 30px; }
+.pv-hero h2 { font-size: 28px; font-weight: 500; line-height: 1.15; letter-spacing: -.01em; color: #fff; margin: 5px 0 8px; text-wrap: balance; }
+.pv-hero > p { font-size: 15px; line-height: 1.5; color: #e2d3c1; max-width: 78ch; text-wrap: pretty; }
+.pv-casos { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; margin-top: 20px; }
+.pv-caso { background: #4c3b2f; border-radius: 10px; padding: 16px 18px; font-size: 14px; line-height: 1.45; color: #eadccb; display: flex; flex-direction: column; gap: 5px; align-items: flex-start; }
+.pv-caso b { font-size: 15px; font-weight: 600; color: #fff; }
+.pv-caso.clave { background: #f4e8d8; color: #3b2d24; }
+.pv-caso.clave b { color: #2e2118; }
+.pv-caso button { background: none; border: none; padding: 4px 0 0; font-size: 14px; font-weight: 600; color: #f4e8d8; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; text-align: left; }
+.pv-busq { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; background: #3b2d24; color: #f4e8d8; border-radius: var(--radius); padding: 13px 18px; font-size: 14px; line-height: 1.4; }
+.pv-busq b { font-weight: 600; color: #fff; overflow-wrap: anywhere; }
+.pv-busq button { border: none; border-radius: 8px; background: #f4e8d8; color: #2e2118; font-size: 13.5px; font-weight: 600; padding: 9px 15px; cursor: pointer; }
+.pv-modal { background: #3b2d24; color: #eadccb; border-radius: 10px; padding: 11px 14px; font-size: 13px; line-height: 1.45; }
+.pv-modal b { color: #fff; font-weight: 600; }
+.cart-aviso { background: #3b2d24; color: #eadccb; padding: 12px 20px; font-size: 13px; line-height: 1.45; flex-shrink: 0; }
+.cart-aviso b { color: #fff; font-weight: 600; }
+.cart-otro { border-top: 1px solid var(--beige-mid); background: var(--beige-light); padding: 12px 20px; font-size: 13px; line-height: 1.45; color: var(--text-mid); flex-shrink: 0; }
+.cart-otro b { font-weight: 600; color: var(--text); }
+.cart-otro button { display: block; background: none; border: none; padding: 4px 0 0; font-size: 13px; font-weight: 600; color: var(--taupe-dark); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+/* Dentro de la preventa todo el catálogo pasa a café oscuro */
+body.en-preventa { --taupe: #7b604c; --taupe-dark: #513e31; --beige-light: #f0e5d6; --badge-preventa: #3b2d24; }
+body.en-preventa .pv-strip { display: block; background: #3b2d24; margin: 0 -24px; padding: 0 24px; }
+.pv-strip-in { max-width: 1240px; margin: 0 auto; min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 14px; font-size: 14px; color: #e2d3c1; }
+.pv-strip-in b { font-weight: 600; color: #fff; }
+.pv-strip-in button { flex-shrink: 0; border: 1.5px solid #f4e8d8; background: none; color: #f4e8d8; border-radius: 8px; font-size: 13px; font-weight: 600; padding: 6px 13px; cursor: pointer; }
+.pv-strip-in button:hover { background: #f4e8d8; color: #2e2118; }
+body.en-preventa .badge-preventa { background: #3b2d24; color: #f4e8d8; }
+body.en-preventa .card-add-btn:not(.added) { background: #513e31; border-color: #513e31; color: #fff; }
+body.en-preventa .card-add-btn:not(.added):hover { background: #3b2d24; }
+body.en-preventa .add-cart-btn { background: #513e31; }
+body.en-preventa .cart-btn { background: #3b2d24; border-color: #3b2d24; }
+body.en-preventa .cart-label { color: #fff; }
+body.en-preventa .cart-count { background: #f4e8d8; color: #2e2118; }
+/* Con pocos productos no hacen falta la barra de pasos ni los filtros */
+body.pv-corta nav.cats, body.pv-corta .filters, body.pv-corta .mbar, body.pv-corta .sort-wrap, body.pv-corta .rtools.vacio, body.en-preventa #carruseles, body.en-preventa .f-toggles { display: none; }
+body.pv-corta .layout { grid-template-columns: minmax(0,1fr); grid-template-areas: "title" "results"; grid-template-rows: auto auto; }
+@media (max-width: 899px) {
+  .pv-banner { grid-template-columns: minmax(0,1fr) auto; gap: 18px; }
+  .pv-fotos { grid-column: 1 / -1; grid-row: 2; }
+  .pv-casos { grid-template-columns: minmax(0,1fr); gap: 8px; }
+}
+@media (max-width: 700px) {
+  .pv-banner { grid-template-columns: minmax(0,1fr); padding: 20px 18px 18px; gap: 14px; margin-bottom: 18px; }
+  .pv-banner-t { font-size: 23px; }
+  .pv-fotos { grid-row: auto; }
+  .pv-fotos span { width: auto; flex: 1 1 0; height: auto; aspect-ratio: 1; }
+  .pv-cta { width: 100%; }
+  .pv-hero { padding: 20px 18px; margin-bottom: 18px; }
+  .pv-hero h2 { font-size: 23px; }
+  .pv-hero > p { font-size: 14px; }
+  .pv-casos { margin-top: 16px; }
+  .pv-caso { padding: 13px 15px; }
+  body.en-preventa .pv-strip { margin: 0 -14px; padding: 0 14px; }
+  .pv-strip-in .largo { display: none; }
+}
+
 /* ══════════ TABLETA Y CELULAR ══════════ */
 @media (max-width: 1100px) {
   .prel-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
@@ -884,6 +954,10 @@ footer img { height: 30px; display: block; margin: 0 auto 6px; opacity: .85; }
 
 <!-- ENCABEZADO -->
 <header>
+  <div class="pv-strip"><div class="pv-strip-in">
+    <span><b>Estás en la preventa.</b><span class="largo"> Estos productos aún no han llegado y se piden aparte.</span></span>
+    <button type="button" data-seccion="normal">Volver al catálogo</button>
+  </div></div>
   <div class="header-inner">
     <div class="logo-area">
       <img src="img/LOGO_ENTREBELL_SKIN_M.png" alt="Entrebell Skin" class="header-logo"
@@ -918,6 +992,26 @@ footer img { height: 30px; display: block; margin: 0 auto 6px; opacity: .85; }
 </nav>
 
 <main>
+  <!-- PREVENTA: banner de entrada (catálogo normal) y explicación (dentro de la preventa) -->
+  <button type="button" class="pv-banner" id="pvBanner" data-seccion="preventa" style="display:none">
+    <span class="pv-banner-txt">
+      <span class="pv-k">Preventa</span>
+      <span class="pv-banner-t">Aparta lo que está por llegar</span>
+      <span class="pv-banner-s" id="pvBannerS"></span>
+    </span>
+    <span class="pv-fotos" id="pvFotos" aria-hidden="true"></span>
+    <span class="pv-cta">Ver la preventa <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </button>
+  <section class="pv-hero" id="pvHero" style="display:none" aria-labelledby="pvHeroT">
+    <div class="pv-k">Preventa</div>
+    <h2 id="pvHeroT">Estos productos aún no han llegado</h2>
+    <p>Vienen en camino y puedes apartarlos desde ya. Por eso se piden aparte de los productos que tenemos disponibles hoy. Tu asesora te confirma la fecha de llegada.</p>
+    <div class="pv-casos">
+      <div class="pv-caso"><b>Quiero productos de la preventa</b>Agrégalos aquí. Se guardan en el carrito de preventa y envías ese pedido por WhatsApp.</div>
+      <div class="pv-caso"><b>Quiero productos disponibles hoy</b>Haz ese pedido en el catálogo normal, que tiene su propio carrito.<button type="button" data-seccion="normal">Ir al catálogo normal</button></div>
+      <div class="pv-caso clave"><b>Quiero de los dos</b>Haz dos pedidos: uno de preventa y otro normal. No se pueden juntar en una sola compra.</div>
+    </div>
+  </section>
   <div class="layout">
     <div class="titlebox">
       <nav class="crumb" id="crumb" aria-label="Ruta"></nav>
@@ -1028,6 +1122,7 @@ footer img { height: 30px; display: block; margin: 0 auto 6px; opacity: .85; }
       <div id="carruseles"></div>
 
       <div id="loading"><div class="spinner"></div><p>Cargando catálogo…</p></div>
+      <div class="pv-busq" id="pvBusq" style="display:none"></div>
       <div class="aviso-busq" id="avisoBusq" style="display:none"></div>
       <div class="product-grid" id="grid"></div>
       <div class="noresults" id="empty" style="display:none"></div>
@@ -1080,6 +1175,7 @@ footer img { height: 30px; display: block; margin: 0 auto 6px; opacity: .85; }
         <div class="pwarn" id="modalWarn" style="display:none"></div>
         <div id="modalDescWrap" style="display:none"></div>
         <div class="modal-combo" id="modalCombo" style="display:none"></div>
+        <div class="pv-modal" id="pvModal" style="display:none"><b>Producto en preventa.</b> Aún no ha llegado. Va en un pedido aparte, no se junta con los productos disponibles hoy.</div>
         <div class="modal-footer">
           <div id="modalPrice" class="modal-price"></div>
           <div class="order-controls" id="orderControls">
@@ -1126,10 +1222,12 @@ footer img { height: 30px; display: block; margin: 0 auto 6px; opacity: .85; }
 <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
 <aside class="cart-drawer" id="cartDrawer" aria-label="Tu pedido">
   <div class="cart-head">
-    <h3>Tu pedido</h3>
+    <h3 id="cartTitulo">Tu pedido</h3>
     <button onclick="closeCart()" title="Cerrar">✕</button>
   </div>
+  <div class="cart-aviso" id="cartAviso" style="display:none"><b>Solo productos de la preventa.</b> Aún no han llegado. Lo que esté disponible hoy se pide aparte, en el catálogo normal.</div>
   <div class="cart-items" id="cartItems"></div>
+  <div class="cart-otro" id="cartOtro" style="display:none"></div>
   <div class="cart-foot" id="cartFoot" style="display:none">
     <div class="cart-total-row">
       <span class="cart-total-label">Total</span>
@@ -1137,7 +1235,7 @@ footer img { height: 30px; display: block; margin: 0 auto 6px; opacity: .85; }
     </div>
     <div class="cart-total-note" id="cartTotalNote"></div>
     <div class="mayorista-notice-box" id="mayoristaCartNotice" style="display:none">Pendiente verificar unidades disponibles con tu asesora.</div>
-    <button class="cart-send-btn" onclick="abrirFormularioCliente()">Enviar pedido por WhatsApp</button>
+    <button class="cart-send-btn" id="cartSendBtn" onclick="abrirFormularioCliente()">Enviar pedido por WhatsApp</button>
     <button class="cart-clear-btn" onclick="clearCart()">Vaciar pedido</button>
   </div>
 </aside>
@@ -1145,7 +1243,7 @@ footer img { height: 30px; display: block; margin: 0 auto 6px; opacity: .85; }
 <!-- DESTINOS DE WHATSAPP -->
 <div class="dest-overlay" id="destOverlay" onclick="closeDestinosIfOutside(event)">
   <div class="dest-modal">
-    <h3>Enviar pedido</h3>
+    <h3 id="destTitulo">Enviar pedido</h3>
     <p id="destDesc">Elige a quién enviar tu pedido por WhatsApp</p>
     <div class="dest-list" id="destList"></div>
     <button class="pwd-cancel" onclick="closeDestinos()">Cancelar</button>
@@ -1155,7 +1253,7 @@ footer img { height: 30px; display: block; margin: 0 auto 6px; opacity: .85; }
 <!-- DATOS DEL CLIENTE -->
 <div class="dest-overlay" id="clienteOverlay" onclick="closeClienteFormIfOutside(event)">
   <div class="dest-modal cliente-modal">
-    <h3>Datos para tu pedido</h3>
+    <h3 id="clienteTitulo">Datos para tu pedido</h3>
     <p>Completa tus datos antes de enviar el pedido por WhatsApp</p>
     <div class="cliente-form">
       <div class="cliente-field">
@@ -1346,6 +1444,12 @@ let marcaSel = 'todas', necSel = 'todas', pielSel = 'todas';
 let precioMin = null, precioMax = null, precioLabel = '';
 let pagina = 1, marcasAbiertas = false;
 
+// ── PREVENTA: subcatálogo con sus propios JSON y su propio carrito ──
+// Si los JSON de preventa están vacíos ([]) o no existen, el banner y la sección desaparecen solos.
+const PV_FILTROS_DESDE = 25;   // con menos productos se ocultan la barra de pasos y los filtros
+let seccion = 'normal';        // 'normal' | 'preventa'
+let pvDetal = [], pvMayorista = [];
+
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const escHTML = esc;
@@ -1474,7 +1578,19 @@ function puntaje(p, info){
 let busqueda = prepararBusqueda('');
 
 // ── CARGA DE DATOS ──
+async function cargarPreventa(archivo){
+  try {
+    const r = await fetch(archivo);
+    if (!r.ok) return [];
+    const data = (await r.json()).filter(p => p.oculto !== true);
+    data.forEach(prepararProducto);
+    return data;
+  } catch(e){ return []; }
+}
+function listaPreventa(){ return modo === 'mayorista' ? pvMayorista : pvDetal; }
+function listaActiva(){ return seccion === 'preventa' ? listaPreventa() : modo === 'mayorista' ? mayoristasProducts : detalProducts; }
 async function cargar(){
+  const pv = cargarPreventa('skink_preventa_productos.json');
   try {
     const r = await fetch('skink_productos.json');
     let data = await r.json();
@@ -1489,9 +1605,16 @@ async function cargar(){
   if (agGuardado !== null){ verAgotados = !!agGuardado; }
   $('toggleAgotados').checked = verAgotados;
   if (lsGet(LS.modo, 'detal') === 'mayorista' && await cargarMayorista()) modo = 'mayorista';
-  allProducts = modo === 'mayorista' ? mayoristasProducts : detalProducts;
+  pvDetal = await pv;
+  // Lo que quedó guardado de una preventa anterior se saca del carrito de preventa
+  carritos.preventa = carritos.preventa.filter(i => pvDetal.some(p => p.referencia === i.ref));
+  if (esEnlacePreventa()){
+    if (listaPreventa().length){ seccion = 'preventa'; cart = carritos.preventa; }
+    else if (!refDelEnlace()) history.replaceState(null, '', location.pathname + location.search);
+  }
+  allProducts = listaActiva();
   $('loading').style.display = 'none';
-  actualizarModoUI(); pintarCats(); render();
+  actualizarModoUI(); actualizarSeccionUI(); pintarCats(); render();
   abrirDesdeEnlace();
   mostrarBienvenida();
 }
@@ -1502,11 +1625,71 @@ async function cargarMayorista(){
     let data = await r.json();
     data = data.filter(p => p.oculto !== true);
     data.forEach(prepararProducto);
+    pvMayorista = await cargarPreventa('skink_preventa_productos_mayorista.json');
     mayoristasProducts = data; mayoristasLoaded = true;
     return true;
   } catch(e){ return false; }
 }
-function productByRef(ref){ return allProducts.find(p => p.referencia === ref) || detalProducts.find(p => p.referencia === ref); }
+function productByRef(ref){ return allProducts.find(p => p.referencia === ref) || (seccion === 'preventa' ? pvDetal : detalProducts).find(p => p.referencia === ref); }
+
+// ── PASAR DEL CATÁLOGO NORMAL A LA PREVENTA Y VOLVER ──
+function agotadosOcultos(){ return !verAgotados && seccion === 'normal'; }
+function txtTarjeta(){ return seccion === 'preventa' ? 'Agregar a preventa' : 'Agregar al carrito'; }
+function txtModal(){ return seccion === 'preventa' ? 'Agregar a preventa' : 'Agregar al pedido'; }
+function cambiarSeccion(s, opciones = {}){
+  if (s === 'preventa' && !listaPreventa().length) s = 'normal';
+  ocultarModal(); enlaceApilado = false;
+  closeFicha(); afCerrar(); cerrarFiltros(); cerrarSugerencias(); closeClienteForm(); closeDestinos();
+  if (!opciones.carrito) closeCart();
+  seccion = s;
+  cart = carritos[s];
+  allProducts = listaActiva();
+  cat = 'todos'; sub = 'Todas'; marcaSel = 'todas'; necSel = 'todas'; pielSel = 'todas'; marcasAbiertas = false;
+  soloNuevos = false; soloPreventa = false; $('fNuevos').checked = false; $('fPreventa').checked = false;
+  precioMin = precioMax = null; precioLabel = ''; $('pMin').value = ''; $('pMax').value = '';
+  orden = 'defecto'; $('sortSel').value = orden; $('sortSelM').value = orden;
+  fijarBusqueda(opciones.q || '');
+  if (!opciones.sinHistorial) history.pushState(null, '', s === 'preventa' ? '#preventa' : location.pathname + location.search);
+  actualizarSeccionUI(); pintarCats(); aplicar();
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+function actualizarSeccionUI(){
+  const pv = seccion === 'preventa';
+  document.body.classList.toggle('en-preventa', pv);
+  document.body.classList.toggle('pv-corta', pv && allProducts.length < PV_FILTROS_DESDE);
+  $('pvHero').style.display = pv ? '' : 'none';
+  $('pvModal').style.display = pv ? '' : 'none';
+  $('cartAviso').style.display = pv ? '' : 'none';
+  $('cartBtn').title = pv ? 'Ver pedido de preventa' : 'Ver pedido';
+  $('cartBtn').querySelector('.cart-label').textContent = pv ? 'Carrito de preventa' : 'Carrito';
+  $('cartTitulo').textContent = pv ? 'Tu pedido de preventa' : 'Tu pedido';
+  $('cartSendBtn').textContent = pv ? 'Enviar pedido de preventa por WhatsApp' : 'Enviar pedido por WhatsApp';
+  $('clienteTitulo').textContent = pv ? 'Datos para tu pedido de preventa' : 'Datos para tu pedido';
+  $('destTitulo').textContent = pv ? 'Enviar pedido de preventa' : 'Enviar pedido';
+  // En celular el buscador es más angosto: texto de ayuda más corto
+  $('search').placeholder = pv ? 'Buscar en la preventa…' : window.matchMedia('(max-width: 700px)').matches
+    ? 'Buscar producto, marca o necesidad…' : 'Buscar producto, marca, ingrediente o necesidad…';
+}
+function coincidenEnPreventa(info){ return seccion === 'normal' ? listaPreventa().filter(p => puntaje(p, info) >= 2) : []; }
+function renderPreventa(){
+  const lista = listaPreventa();
+  $('pvBanner').style.display = (seccion === 'normal' && lista.length && !q && pagina === 1) ? '' : 'none';
+  const marcas = [...new Set(lista.map(p => p.marca))];
+  const deMarcas = marcas.length > 1 && marcas.length <= 4 ? ' de ' + marcas.slice(0, -1).join(', ') + ' y ' + marcas[marcas.length - 1] : '';
+  $('pvBannerS').textContent = `${lista.length} producto${lista.length === 1 ? '' : 's'}${deMarcas} que aún no han llegado. Se piden aparte de tu compra normal, con su propio carrito.`;
+  const fotos = marcas.map(m => lista.find(p => p.marca === m && imgSrc(p))).concat(lista.filter(imgSrc)).filter(Boolean);
+  const html = [...new Set(fotos)].slice(0, 4).map(p => `<span><img src="${esc(imgSrc(p))}" alt="" onerror="this.parentElement.remove()"></span>`).join('');
+  if ($('pvFotos').dataset.h !== html){ $('pvFotos').dataset.h = html; $('pvFotos').innerHTML = html; }
+  // Si lo que se busca en el catálogo normal está en la preventa, se avisa
+  const hits = q ? coincidenEnPreventa(busqueda) : [];
+  $('pvBusq').style.display = hits.length ? '' : 'none';
+  if (hits.length){
+    $('pvBusq').innerHTML = `<span>${hits.length === 1 ? `<b>${esc(hits[0].nombre)}</b> está en preventa y se pide aparte.` : `<b>${hits.length} productos</b> de “${esc(q)}” están en preventa y se piden aparte.`}</span><button type="button">Ver en la preventa</button>`;
+    $('pvBusq').querySelector('button').onclick = () => cambiarSeccion('preventa', { q });
+  }
+  $('fPreventaSw').style.display = (seccion === 'normal' && allProducts.some(p => p.preventa)) ? '' : 'none';
+}
+document.querySelectorAll('[data-seccion]').forEach(b => b.onclick = () => cambiarSeccion(b.dataset.seccion));
 
 // ── PRECIOS ──
 function precioNum(p){ return (p && typeof p.precio === 'number' && p.precio > 0) ? p.precio : null; }
@@ -1523,7 +1706,7 @@ function filtrar(sin = {}){
   if (soloPreventa) list = list.filter(p => p.preventa);
   // Una referencia exacta se muestra aunque esté agotada (quien la escribe busca ese producto)
   const refExacta = !sin.q && q && allProducts.some(p => p._ref === busqueda.ref);
-  if (!verAgotados && !refExacta) list = list.filter(p => !p.agotado);
+  if (agotadosOcultos() && !refExacta) list = list.filter(p => !p.agotado);
   if (!sin.marca && marcaSel !== 'todas') list = list.filter(p => p.marca === marcaSel);
   if (!sin.nec && necSel !== 'todas') list = list.filter(p => necDe(p).includes(necSel));
   if (!sin.piel && pielSel !== 'todas') list = list.filter(p => { const t = pielDe(p); return t.includes(pielSel) || t.includes('Todas'); });
@@ -1563,7 +1746,7 @@ function ordenar(list){
 }
 function filtrosActivos(){
   return (cat !== 'todos') + (sub !== 'Todas') + (marcaSel !== 'todas') + (necSel !== 'todas') + (pielSel !== 'todas') +
-    soloNuevos + soloPreventa + hayRangoPrecio() + !verAgotados;
+    soloNuevos + soloPreventa + hayRangoPrecio() + agotadosOcultos();
 }
 function sinFiltros(){ return cat === 'todos' && !q && sub === 'Todas' && marcaSel === 'todas' && necSel === 'todas' && pielSel === 'todas' && !soloNuevos && !soloPreventa && !hayRangoPrecio(); }
 function aplicar(){ pagina = 1; render(); }
@@ -1707,9 +1890,9 @@ $('pGo').onclick = aplicarRangoManual;
    nadie se quede sin encontrar un producto por un filtro olvidado */
 function limpiarFiltros(){
   cat = 'todos'; sub = 'Todas'; marcaSel = 'todas'; necSel = 'todas'; pielSel = 'todas';
-  soloNuevos = false; soloPreventa = false; verAgotados = true;
+  soloNuevos = false; soloPreventa = false; if (seccion === 'normal') verAgotados = true;
   precioMin = precioMax = null; precioLabel = ''; $('pMin').value = ''; $('pMax').value = '';
-  $('fNuevos').checked = false; $('fPreventa').checked = false; $('toggleAgotados').checked = true;
+  $('fNuevos').checked = false; $('fPreventa').checked = false; $('toggleAgotados').checked = verAgotados;
   pintarCats(); aplicar();
 }
 function fijarBusqueda(texto, escribiendo){
@@ -1731,7 +1914,7 @@ function pintarChips(){
   if (soloNuevos) chips.push(['Solo nuevos', () => { soloNuevos = false; $('fNuevos').checked = false; aplicar(); }]);
   if (soloPreventa) chips.push(['Solo preventa', () => { soloPreventa = false; $('fPreventa').checked = false; aplicar(); }]);
   if (hayRangoPrecio()) chips.push([precioLabel, quitarPrecio]);
-  if (!verAgotados) chips.push(['Sin agotados', () => { verAgotados = true; $('toggleAgotados').checked = true; aplicar(); }]);
+  if (agotadosOcultos()) chips.push(['Sin agotados', () => { verAgotados = true; $('toggleAgotados').checked = true; aplicar(); }]);
   $('chips').innerHTML = chips.map((c,i) =>
     `<button type="button" class="fchip" data-i="${i}" title="Quitar este filtro"><span>${esc(c[0])}</span><span class="x">✕</span></button>`).join('') +
     (chips.length > 1 ? '<button type="button" class="chips-clear" id="chipsClear">Limpiar filtros</button>' : '');
@@ -1751,8 +1934,8 @@ function badgesHTML(p){
   let b = '';
   if (isMasVendido(p)) b += '<span class="badge badge-vendidos">Más vendidos</span>';
   if (p.agotado) b += '<span class="badge badge-agotado">Agotado</span>';
-  if (p.nuevo && !p.agotado) b += '<span class="badge badge-nuevo">Nuevo</span>';
-  if (p.restock && !p.agotado) b += '<span class="badge badge-restock">Restock</span>';
+  if (p.nuevo && !p.agotado && !p.preventa) b += '<span class="badge badge-nuevo">Nuevo</span>';
+  if (p.restock && !p.agotado && !p.preventa) b += '<span class="badge badge-restock">Restock</span>';
   if (p.preventa) b += '<span class="badge badge-preventa">Preventa</span>';
   if (p.combo) b += '<span class="badge badge-combo">Combo</span>';
   return b;
@@ -1785,7 +1968,7 @@ function cardHTML(p){
       ${tags}
       <div class="card-footer">${precio}
         ${p.agotado ? '<span class="card-hint" style="display:inline">Ver más →</span>'
-                    : '<button class="card-add-btn" data-add="' + ref + '"><span class="card-add-ico">🛍️</span>Agregar al carrito</button>'}
+                    : '<button class="card-add-btn" data-add="' + ref + '"><span class="card-add-ico">🛍️</span>' + txtTarjeta() + '</button>'}
       </div>
     </div></div>`;
 }
@@ -1806,7 +1989,7 @@ function carruselHTML(id, clase, titulo, lista){
 }
 function renderCarruseles(){
   const box = $('carruseles');
-  if (!sinFiltros() || pagina !== 1){ box.innerHTML = ''; return; }
+  if (seccion === 'preventa' || !sinFiltros() || pagina !== 1){ box.innerHTML = ''; return; }
   const base = filtrar();
   const best = base.filter(isMasVendido).sort((a,b) => (a.agotado?1:0) - (b.agotado?1:0));
   const prev = base.filter(p => p.preventa === true).sort((a,b) => (a.agotado?1:0) - (b.agotado?1:0));
@@ -1828,7 +2011,7 @@ function guardarVisto(ref){
 function renderVistos(){
   const refs = lsGet(LS.vistos, []);
   const list = (Array.isArray(refs) ? refs : []).map(r => allProducts.find(p => p.referencia === r)).filter(Boolean);
-  if (!list.length){ $('vistosWrap').style.display = 'none'; return; }
+  if (!list.length || seccion === 'preventa'){ $('vistosWrap').style.display = 'none'; return; }
   $('vistosWrap').style.display = 'block';
   $('vistosGrid').innerHTML = list.map(p => `<button type="button" class="visto" data-ref="${esc(p.referencia)}">
       <span class="vt">${imgSrc(p) ? `<img src="${esc(imgSrc(p))}" alt="" loading="lazy" onerror="this.remove()">` : ''}</span>
@@ -1871,7 +2054,7 @@ function pintarSinResultados(){
   if (!q){
     box.innerHTML = `<div class="nr-box"><div class="nr-icon">${ICON_LUPA}</div><div class="nr-txt">
       <h2>No hay productos con estos filtros</h2>
-      <ul><li>Quita alguno de los filtros activos para ver más productos.</li>${!verAgotados ? '<li>Los productos agotados están ocultos.</li>' : ''}</ul>
+      <ul><li>Quita alguno de los filtros activos para ver más productos.</li>${agotadosOcultos() ? '<li>Los productos agotados están ocultos.</li>' : ''}</ul>
       <div class="nr-try"><button type="button" class="nr-chip primary" data-act="limpiar">Limpiar filtros</button></div>
     </div></div>`;
   } else {
@@ -1894,16 +2077,18 @@ function pintarSinResultados(){
     if (!parecidos.filter(p => !p.agotado).length){ parecidos = allProducts.filter(isMasVendido); tituloSug = 'Lo más vendido'; }
     parecidos = parecidos.filter(p => !p.agotado).slice(0, 4);
     box.innerHTML = `<div class="nr-box"><div class="nr-icon">${ICON_LUPA}</div><div class="nr-txt">
-      <h2>No encontramos productos para “${esc(q)}”${conFiltros ? ' con los filtros activos' : ''}</h2>
+      <h2>No encontramos productos para “${esc(q)}”${seccion === 'preventa' ? ' en la preventa' : coincidenEnPreventa(busqueda).length ? ' entre los disponibles hoy' : ''}${conFiltros ? ' con los filtros activos' : ''}</h2>
       <ul><li>Revisa que esté bien escrito.</li><li>Usa menos palabras o palabras más generales.</li><li>Busca por marca o por referencia.</li></ul>
       ${(conFiltros && global.length) || intentos.length ? `<div class="nr-try">
         ${conFiltros && global.length ? `<button type="button" class="nr-chip primary" data-act="todo">Ver ${global.length} en todo el catálogo</button>` : ''}
         ${intentos.length ? '<span class="lbl">Prueba con:</span>' + intentos.map(([w,n]) => `<button type="button" class="nr-chip" data-w="${esc(w)}">${esc(w)} (${n})</button>`).join('') : ''}
       </div>` : ''}
     </div></div>
+    ${seccion === 'preventa' ? '<div class="nr-try"><button type="button" class="nr-chip primary" data-normal>Buscar en el catálogo normal</button></div>' : ''}
     ${parecidos.length ? `<div class="nr-sug"><h3>${tituloSug}</h3><div class="product-grid">${parecidos.map(cardHTML).join('')}</div></div>` : ''}`;
     conectarTarjetas(box);
   }
+  box.querySelectorAll('[data-normal]').forEach(b => b.onclick = () => cambiarSeccion('normal', { q }));
   box.querySelectorAll('[data-act]').forEach(b => b.onclick = limpiarFiltros);
   box.querySelectorAll('[data-w]').forEach(b => b.onclick = () => { fijarBusqueda(b.dataset.w); aplicar(); });
 }
@@ -1919,7 +2104,7 @@ function render(){
   const ps = PASOS.find(x => x.id === cat);
   const crumbs = [];
   if (cat !== 'todos' || q){
-    crumbs.push('<button type="button" data-crumb="inicio">Inicio</button>');
+    crumbs.push('<button type="button" data-crumb="inicio">' + (seccion === 'preventa' ? 'Preventa' : 'Inicio') + '</button>');
     if (ps){
       crumbs.push('<span aria-hidden="true">›</span>');
       crumbs.push(sub !== 'Todas' ? `<button type="button" data-crumb="cat">${esc(ps.nombre)}</button>` : `<span>${esc(ps.nombre)}</span>`);
@@ -1932,7 +2117,7 @@ function render(){
     if (b.dataset.crumb === 'inicio'){ fijarBusqueda(''); elegirCategoria('todos'); }
     else { sub = 'Todas'; aplicar(); }
   });
-  $('title').textContent = q ? `“${q}”` : sub !== 'Todas' ? sub : ps ? ps.nombre : 'Todos los productos';
+  $('title').textContent = q ? `“${q}”` : sub !== 'Todas' ? sub : ps ? ps.nombre : seccion === 'preventa' ? 'Productos en preventa' : 'Todos los productos';
   $('count').textContent = list.length.toLocaleString('es-CO') + (list.length === 1 ? ' resultado' : ' resultados') +
     (modo === 'mayorista' ? ' · precios mayoristas' : ' · precios detal');
 
@@ -1947,10 +2132,11 @@ function render(){
   const soloParecidos = q && list.length && list.every(p => { const s = puntaje(p, busqueda); return s === 1 || s === 0.7; });
   $('avisoBusq').style.display = soloParecidos ? 'flex' : 'none';
   if (soloParecidos) $('avisoBusq').innerHTML = `<div class="nr-icon">${ICON_LUPA}</div><div>
-    <b>No encontramos “${esc(q)}”</b><span>Quizás te interesen estos productos parecidos.</span></div>`;
+    <b>${coincidenEnPreventa(busqueda).length ? `“${esc(q)}” no está entre los productos disponibles hoy` : `No encontramos “${esc(q)}”`}</b><span>Quizás te interesen estos productos parecidos.</span></div>`;
   pintarPaginas(total);
   renderCarruseles();
   renderBannerAF();
+  renderPreventa();
   renderVistos();
   updateCartUI();
 
@@ -1991,7 +2177,8 @@ function actualizarModoUI(){
 }
 function aplicarModo(m){
   modo = m; lsSet(LS.modo, m);
-  allProducts = m === 'mayorista' ? mayoristasProducts : detalProducts;
+  if (seccion === 'preventa' && !listaPreventa().length) cambiarSeccion('normal');
+  allProducts = listaActiva();
   precioMin = precioMax = null; precioLabel = ''; $('pMin').value = ''; $('pMax').value = '';
   actualizarModoUI(); aplicar();
   if ($('modalOverlay').classList.contains('open') && currentProduct){
@@ -2069,6 +2256,8 @@ function pintarSugerencias(){
   } else {
     html += `<div class="sug-label" style="text-transform:none;letter-spacing:0;font-size:13px;font-weight:400;color:var(--text-mid);padding:12px 16px">No hay productos que coincidan con “${esc(texto)}”.</div>`;
   }
+  const enPv = coincidenEnPreventa(info);
+  if (enPv.length) html += `<button type="button" class="sug-item sug-all" role="option" data-tipo="preventa">Ver ${enPv.length} en la preventa (se pide${enPv.length === 1 ? '' : 'n'} aparte) ›</button>`;
   box.innerHTML = html;
   box.classList.add('open');
   $('search').setAttribute('aria-expanded', 'true');
@@ -2081,6 +2270,7 @@ function elegirSugerencia(b){
   cerrarSugerencias();
   const tipo = b.dataset.tipo;
   if (tipo === 'producto'){ abrirProducto(b.dataset.ref); return; }
+  if (tipo === 'preventa'){ $('search').blur(); cambiarSeccion('preventa', { q: texto }); return; }
   if (tipo === 'grupo'){
     fijarBusqueda(texto); cat = pasoDeCategoria(b.dataset.c); sub = b.dataset.c; marcaSel = 'todas'; necSel = 'todas'; pielSel = 'todas';
     pintarCats(); aplicar();
@@ -2199,14 +2389,25 @@ function setSlideImage(img, src){
 
 // ── Enlace propio de cada producto: …/portal-skink/#p=MEDICUBE57 ──
 let enlaceApilado = false;
-function refDelEnlace(){ const m = location.hash.match(/^#p=(.+)$/); return m ? decodeURIComponent(m[1]) : null; }
+// Los de la preventa: …/portal-skink/#preventa y …/portal-skink/#preventa/p=MEDICUBE57
+function esEnlacePreventa(){ return /^#preventa(\/|$)/.test(location.hash); }
+function urlSeccion(){ return location.pathname + location.search + (seccion === 'preventa' ? '#preventa' : ''); }
+function refDelEnlace(){ const m = location.hash.match(/^#(?:preventa\/)?p=(.+)$/); return m ? decodeURIComponent(m[1]) : null; }
 function abrirDesdeEnlace(){
   const ref = refDelEnlace();
   if (!ref) return;
   if (productByRef(ref)) abrirProducto(ref, { desdeEnlace: true });
-  else history.replaceState(null, '', location.pathname + location.search);
+  else if (seccion === 'normal' && listaPreventa().some(p => p.referencia === ref)){
+    // Enlace de antes a un producto que ahora está en preventa
+    history.replaceState(null, '', '#preventa/p=' + encodeURIComponent(ref));
+    cambiarSeccion('preventa', { sinHistorial: true });
+    abrirProducto(ref, { desdeEnlace: true });
+  }
+  else history.replaceState(null, '', urlSeccion());
 }
 window.addEventListener('popstate', () => {
+  const s = esEnlacePreventa() && listaPreventa().length ? 'preventa' : 'normal';
+  if (s !== seccion) cambiarSeccion(s, { sinHistorial: true });
   const ref = refDelEnlace();
   if (ref && productByRef(ref)) abrirProducto(ref, { desdeEnlace: true });
   else { enlaceApilado = false; ocultarModal(); }
@@ -2217,12 +2418,12 @@ const HORARIO = { 'ambos': [ICON_SOL + ICON_LUNA, 'mañana y noche'], 'mañana':
 function abrirProducto(ref, opciones = {}){
   const p = productByRef(ref);
   if (!p) return;
-  const hash = '#p=' + encodeURIComponent(p.referencia);
+  const hash = (seccion === 'preventa' ? '#preventa/p=' : '#p=') + encodeURIComponent(p.referencia);
   if (!opciones.desdeEnlace && location.hash !== hash){
     if (!$('modalOverlay').classList.contains('open') && !refDelEnlace()){ history.pushState({ producto: ref }, '', hash); enlaceApilado = true; }
     else history.replaceState({ producto: ref }, '', hash);
   }
-  guardarVisto(p.referencia);
+  if (seccion === 'normal') guardarVisto(p.referencia);
   currentProduct = p;
   modalSlide = 0;
   modalHasFicha = !!(p.ficha && String(p.ficha).trim());
@@ -2338,7 +2539,7 @@ function abrirProducto(ref, opciones = {}){
   $('orderControls').style.display = p.agotado ? 'none' : '';
   $('pAgotadoMsg').style.display = p.agotado ? 'block' : 'none';
   const addBtn = $('addCartBtn');
-  addBtn.textContent = 'Agregar al pedido'; addBtn.classList.remove('added');
+  addBtn.textContent = txtModal(); addBtn.classList.remove('added');
 
   pintarRelacionados(p, pintarSimilares(p));
 
@@ -2376,7 +2577,7 @@ function closeModal(){
   ocultarModal();
   if (!estabaAbierto || !refDelEnlace()) return;
   if (enlaceApilado){ enlaceApilado = false; history.back(); }
-  else history.replaceState(null, '', location.pathname + location.search);
+  else history.replaceState(null, '', urlSeccion());
 }
 $('modalCloseBtn').onclick = closeModal;
 $('modalOverlay').addEventListener('click', e => { if (e.target === $('modalOverlay')) closeModal(); });
@@ -2614,7 +2815,8 @@ function pintarRelacionados(p, excluir){
 // ════════════════════════════════════════════════════════════════
 //  CARRITO DE PEDIDOS
 // ════════════════════════════════════════════════════════════════
-const CART_KEY = 'entrebell_skin_pedido';
+// Dos carritos separados: el del catálogo normal y el de la preventa
+const CART_KEYS = { normal: 'entrebell_skin_pedido', preventa: 'entrebell_skin_pedido_subpreventa' };
 const CATALOG_NAME = 'Entrebell Skin';
 const WHATSAPP_DESTINOS = {
   detal: [
@@ -2636,11 +2838,12 @@ const WHATSAPP_DESTINOS = {
   ]
 };
 // Cada ítem: { ref, qty, nota, rutina }. Los precios NO se guardan: se leen según el modo activo.
-let cart = loadCart();
+let carritos = { normal: loadCart('normal'), preventa: loadCart('preventa') };
+let cart = carritos.normal;   // siempre es el carrito de la sección abierta
 let modalQtyVal = 1;
-function loadCart(){
+function loadCart(s){
   try {
-    const arr = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
+    const arr = JSON.parse(localStorage.getItem(CART_KEYS[s]) || '[]');
     if (!Array.isArray(arr)) return [];
     return arr.filter(i => i && typeof i.ref === 'string' && Number(i.qty) > 0).map(i => ({
       ref: i.ref, qty: Math.min(999, Math.max(1, Math.floor(Number(i.qty)))),
@@ -2648,7 +2851,7 @@ function loadCart(){
     }));
   } catch(e){ return []; }
 }
-function saveCart(){ try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch(e){} }
+function saveCart(){ try { localStorage.setItem(CART_KEYS[seccion], JSON.stringify(cart)); } catch(e){} }
 function pricedProductByRef(ref){ return allProducts.find(p => p.referencia === ref); }
 function unitPriceNum(ref){ const p = pricedProductByRef(ref); return (p && typeof p.precio === 'number') ? p.precio : null; }
 function unitPriceRaw(ref){ const p = pricedProductByRef(ref); return p ? p.precio : (modo === 'mayorista' ? 'No disponible en mayorista' : null); }
@@ -2666,7 +2869,7 @@ function addCurrentToCart(){
   agregarAlCarrito(currentProduct.referencia, modalQtyVal, ($('modalNota').value || '').trim(), false);
   const btn = $('addCartBtn');
   btn.textContent = 'Agregado ✓'; btn.classList.add('added');
-  setTimeout(() => { btn.textContent = 'Agregar al pedido'; btn.classList.remove('added'); }, 1200);
+  setTimeout(() => { btn.textContent = txtModal(); btn.classList.remove('added'); }, 1200);
 }
 function quickAddToCart(ev, ref){
   ev.stopPropagation();
@@ -2675,7 +2878,7 @@ function quickAddToCart(ev, ref){
   agregarAlCarrito(ref, 1, '', false);
   const btn = ev.currentTarget;
   btn.innerHTML = '<span class="card-add-ico">✓</span>Agregado'; btn.classList.add('added');
-  setTimeout(() => { btn.innerHTML = '<span class="card-add-ico">🛍️</span>Agregar al carrito'; btn.classList.remove('added'); }, 1200);
+  setTimeout(() => { btn.innerHTML = '<span class="card-add-ico">🛍️</span>' + txtTarjeta(); btn.classList.remove('added'); }, 1200);
 }
 function openCart(){
   const wasOpen = $('cartDrawer').classList.contains('open');
@@ -2692,15 +2895,24 @@ $('cartBtn').onclick = openCart;
 function cartQtyDelta(idx, d){ const it = cart[idx]; if (!it) return; it.qty = Math.max(1, Math.min(999, it.qty + d)); saveCart(); updateCartUI(); }
 function cartQtySet(idx, val){ const it = cart[idx]; if (!it) return; let n = parseInt(val, 10); if (isNaN(n)) n = 1; it.qty = Math.max(1, Math.min(999, n)); saveCart(); updateCartUI(); }
 function removeCartItem(idx){ cart.splice(idx, 1); saveCart(); updateCartUI(); }
-function clearCart(){ if (!cart.length) return; if (!confirm('¿Vaciar todo el pedido?')) return; cart = []; saveCart(); updateCartUI(); }
+function clearCart(){ if (!cart.length) return; if (!confirm(seccion === 'preventa' ? '¿Vaciar todo el pedido de preventa?' : '¿Vaciar todo el pedido?')) return; cart = carritos[seccion] = []; saveCart(); updateCartUI(); }
 function updateCartUI(){
   const n = cartUnits();
   const badge = $('cartCount');
   badge.textContent = n > 99 ? '99+' : n;
   badge.classList.toggle('show', n > 0);
+  const otra = seccion === 'preventa' ? 'normal' : 'preventa';
+  const nOtra = (otra === 'preventa' && !listaPreventa().length) ? 0 : carritos[otra].reduce((t, i) => t + i.qty, 0);
+  $('cartOtro').style.display = nOtra ? '' : 'none';
+  if (nOtra){
+    const un = nOtra + (nOtra === 1 ? ' unidad' : ' unidades');
+    $('cartOtro').innerHTML = (otra === 'preventa' ? `También tienes <b>${un} en tu pedido de preventa</b>. Ese pedido se envía aparte.<button type="button">Ver pedido de preventa</button>`
+      : `También tienes <b>${un} en tu pedido normal</b>. Ese pedido se envía aparte.<button type="button">Ver pedido normal</button>`);
+    $('cartOtro').querySelector('button').onclick = () => cambiarSeccion(otra, { carrito: true });
+  }
   const wrap = $('cartItems'), foot = $('cartFoot');
   if (!cart.length){
-    wrap.innerHTML = '<div class="cart-empty">Tu pedido está vacío.<br>Abre un producto y pulsa "Agregar al pedido".</div>';
+    wrap.innerHTML = '<div class="cart-empty">' + (seccion === 'preventa' ? 'Tu pedido de preventa está vacío.<br>Agrega aquí los productos de la preventa.' : 'Tu pedido está vacío.<br>Abre un producto y pulsa "Agregar al pedido".') + '</div>';
     foot.style.display = 'none'; return;
   }
   foot.style.display = '';
@@ -2815,7 +3027,10 @@ function buildOrderMessage(){
   lines.push('• Teléfono: ' + (clienteData.telefono || ''));
   if (modo === 'mayorista') lines.push('• Agente retenedor: ' + (clienteData.agenteRetenedor === 'si' ? 'Sí' : 'No'));
   lines.push(SEP); lines.push('');
-  lines.push('*NUEVO PEDIDO — ' + CATALOG_NAME.toUpperCase() + '*');
+  if (seccion === 'preventa'){
+    lines.push('*PEDIDO DE PREVENTA — ' + CATALOG_NAME.toUpperCase() + '*');
+    lines.push('Son productos que aún no han llegado. Este pedido va aparte de los productos disponibles.');
+  } else lines.push('*NUEVO PEDIDO — ' + CATALOG_NAME.toUpperCase() + '*');
   lines.push('Lista de precios: *' + (modo === 'mayorista' ? 'Mayorista' : 'Detal') + '*');
   lines.push(SEP); lines.push('');
   const analisis = cart.some(it => it.rutina) ? lsGet(LS.analisis, null) : null;
@@ -2855,7 +3070,7 @@ function buildOrderMessage(){
     }
   }
   lines.push('');
-  lines.push('_Enviado desde el catálogo ' + CATALOG_NAME + '_');
+  lines.push('_Enviado desde ' + (seccion === 'preventa' ? 'la preventa del' : 'el') + ' catálogo ' + CATALOG_NAME + '_');
   return lines.join('\n');
 }
 
@@ -3317,7 +3532,7 @@ $('afOverlay').addEventListener('click', e => { if (e.target === $('afOverlay'))
 
 /* El aviso del análisis sale en el inicio y en los pasos 1 a 4, sin búsqueda ni filtros, en la página 1 */
 function renderBannerAF(){
-  const ok = ['todos','limpieza','tonicos','tratamiento','hidratar'].includes(cat) && !q && pagina === 1 && sub === 'Todas' &&
+  const ok = seccion === 'normal' && ['todos','limpieza','tonicos','tratamiento','hidratar'].includes(cat) && !q && pagina === 1 && sub === 'Todas' &&
     marcaSel === 'todas' && necSel === 'todas' && pielSel === 'todas' && !soloNuevos && !soloPreventa && !hayRangoPrecio();
   $('afBanner').style.display = ok ? '' : 'none';
 }
@@ -3379,9 +3594,7 @@ document.addEventListener('keydown', e => {
   if (window.ResizeObserver){ const ro = new ResizeObserver(set); ro.observe(h); ro.observe(n); }
 })();
 
-// En celular el buscador es más angosto: texto de ayuda más corto
-if (window.matchMedia('(max-width: 700px)').matches) $('search').placeholder = 'Buscar producto, marca o necesidad…';
-
+actualizarSeccionUI();
 initCatArrows();
 updateCartUI();
 cargar();

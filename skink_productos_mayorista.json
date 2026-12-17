@@ -2119,7 +2119,7 @@
     "precio": 2000,
     "categoria": "Sérum",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON54.jpg",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -2175,7 +2175,7 @@
     "precio": 2000,
     "categoria": "Maquillaje",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON55.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -2195,7 +2195,7 @@
     "precio": 2000,
     "categoria": "Maquillaje",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON56.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -2215,7 +2215,7 @@
     "precio": 2000,
     "categoria": "Maquillaje",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON57.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -2235,7 +2235,7 @@
     "precio": 2000,
     "categoria": "Maquillaje",
     "descripcion": "",
-    "imagen": "img/skink/MIXSOON58.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -2547,7 +2547,8 @@
     "ficha": "img/fichas/ANUA2.png",
     "video": "img/videos/Anua2.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto": true
   },
   {
     "id": "ANUA26",
@@ -4354,7 +4355,8 @@
         "nombre": "Extracto de canela",
         "funcion": "Ayuda a que la piel se vea saludable"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "MEDICUBE46",
@@ -5128,7 +5130,8 @@
         "nombre": "Cápsulas de escualano y ácido tióctico",
         "funcion": "Hidratan y apoyan la barrera"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "MEDICUBE19",
@@ -5345,7 +5348,8 @@
         "nombre": "Niacinamida",
         "funcion": "Unifica el tono y suaviza la textura"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "MEDICUBE39",
@@ -5729,7 +5733,8 @@
         "nombre": "Péptidos",
         "funcion": "Firmeza y elasticidad"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "MEDICUBE61",
@@ -5903,7 +5908,8 @@
     "ficha": "img/fichas/MEDICUBE21.png",
     "video": "img/videos/MEDICUBE21.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto": true
   },
   {
     "id": "MEDICUBE20",
@@ -6243,7 +6249,8 @@
     "ficha": "img/fichas/MEDICUBE27.png",
     "video": "img/videos/Medicube27.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto": true
   },
   {
     "id": "MEDICUBE70",
@@ -8747,7 +8754,7 @@
     "precio": 2000,
     "categoria": "Sérum",
     "descripcion": "",
-    "imagen": "img/skink/SKIN1004-102.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -8834,7 +8841,7 @@
     "precio": 2000,
     "categoria": "Segunda Limpieza",
     "descripcion": "",
-    "imagen": "img/skink/SKIN1004-93.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -8873,7 +8880,7 @@
     "precio": 2000,
     "categoria": "Tónico",
     "descripcion": "",
-    "imagen": "img/skink/SKIN1004-103.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -13639,7 +13646,8 @@
     "ficha": "img/fichas/MEDICUBE107.png",
     "video": "img/videos/MEDICUBE107.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto": true
   },
   {
     "id": "ROUND-LAB19",
@@ -14563,7 +14571,7 @@
     "precio": 2000,
     "categoria": "Tónico",
     "descripcion": "",
-    "imagen": "img/skink/TOCOBO71.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
@@ -14611,7 +14619,7 @@
     "precio": 2000,
     "categoria": "Sérum",
     "descripcion": "",
-    "imagen": "img/skink/TOCOBO70.webp",
+    "imagen": "",
     "agotado": false,
     "nuevo": true,
     "tipos_piel": [
