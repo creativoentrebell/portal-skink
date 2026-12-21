@@ -1578,11 +1578,16 @@ function puntaje(p, info){
 let busqueda = prepararBusqueda('');
 
 // ── CARGA DE DATOS ──
+// Programación de la preventa: "preventa_desde" (en los JSON de preventa) hace que el producto aparezca en la
+// preventa solo desde esa fecha y hora; "oculto_desde" (en los JSON principales) lo oculta del catálogo normal
+// desde esa misma hora. Antes de esa hora todo se ve como si la preventa no existiera.
+function ocultoAhora(p){ return p.oculto === true || (!!p.oculto_desde && Date.now() >= Date.parse(p.oculto_desde)); }
+function preventaActiva(p){ return !p.preventa_desde || Date.now() >= Date.parse(p.preventa_desde); }
 async function cargarPreventa(archivo){
   try {
     const r = await fetch(archivo);
     if (!r.ok) return [];
-    const data = (await r.json()).filter(p => p.oculto !== true);
+    const data = (await r.json()).filter(p => !ocultoAhora(p) && preventaActiva(p));
     data.forEach(prepararProducto);
     return data;
   } catch(e){ return []; }
@@ -1594,7 +1599,7 @@ async function cargar(){
   try {
     const r = await fetch('skink_productos.json');
     let data = await r.json();
-    data = data.filter(p => p.oculto !== true);   // "oculto": true = está en el catálogo de preventa
+    data = data.filter(p => !ocultoAhora(p));   // "oculto": true = está en el catálogo de preventa ("oculto_desde": desde esa hora)
     data.forEach(prepararProducto);
     detalProducts = data;
   } catch(e){
@@ -1623,7 +1628,7 @@ async function cargarMayorista(){
   try {
     const r = await fetch('skink_productos_mayorista.json');
     let data = await r.json();
-    data = data.filter(p => p.oculto !== true);
+    data = data.filter(p => !ocultoAhora(p));
     data.forEach(prepararProducto);
     pvMayorista = await cargarPreventa('skink_preventa_productos_mayorista.json');
     mayoristasProducts = data; mayoristasLoaded = true;

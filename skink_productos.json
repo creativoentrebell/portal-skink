@@ -2311,7 +2311,8 @@
     "ficha": "img/fichas/ANUA31.jpg",
     "video": "img/videos/Anua31.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "ANUA7",
@@ -2378,7 +2379,8 @@
     "ficha": "img/fichas/ANUA3.jpg",
     "video": "img/videos/Anua3.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "ANUA19",
@@ -2569,7 +2571,8 @@
         "nombre": "4 % TXA",
         "funcion": "Atenúa manchas oscuras"
       }
-    ]
+    ],
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "ANUA2",
@@ -2580,7 +2583,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum ligero, no grasoso y no comedogénico que ayuda a atenuar las manchas que dejan las imperfecciones, suaviza la textura, calma la irritación, equilibra el exceso de grasa y previene los poros obstruidos, mientras hidrata. Para piel grasa, sensible o con tendencia al acné. Ingredientes claves: Ácido azelaico (10%), hialuronato de sodio, niacinamida, centella asiática, pantenol, escualano.",
     "imagen": "img/skink/ANUA2.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -2590,8 +2593,7 @@
     "ficha": "img/fichas/ANUA2.png",
     "video": "img/videos/Anua2.mp4",
     "mas_vendido": false,
-    "preventa": false,
-    "oculto": true
+    "preventa": false
   },
   {
     "id": "ANUA26",
@@ -3126,7 +3128,8 @@
       "Piel Grasa y Poros"
     ],
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "ANUA35",
@@ -3861,7 +3864,8 @@
       "Protección Solar"
     ],
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "BEAUTY9",
@@ -4361,7 +4365,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum ligero de rápida absorción para piel grasa o mixta que ayuda a minimizar la apariencia de los poros, mejorar la textura irregular y equilibrar el exceso de grasa sin deshidratar. Uso mañana y noche. Ingredientes claves: niacinamida, extracto de flor de camelia y extractos botánicos.",
     "imagen": "img/skink/MEDICUBE1.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4398,8 +4402,7 @@
         "nombre": "Extracto de canela",
         "funcion": "Ayuda a que la piel se vea saludable"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "MEDICUBE46",
@@ -4604,7 +4607,8 @@
     "ficha": "img/fichas/MEDICUBE9.png",
     "video": "img/videos/MEDICUBE9.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE44",
@@ -4741,7 +4745,8 @@
     "ficha": "img/fichas/MEDICUBE36.png",
     "video": "img/videos/Medicube36.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE4",
@@ -4826,7 +4831,8 @@
     ],
     "ficha": "img/fichas/MEDICUBE78.png",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE13",
@@ -4937,7 +4943,8 @@
     "ficha": "img/fichas/MEDICUBE72.png",
     "video": "img/videos/Medicube72.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE62",
@@ -5135,7 +5142,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum iluminador con microcápsulas que liberan escualano y ácido tióctico al masajearlo sobre la piel. Enfocado en manchas, hiperpigmentación, piel apagada y tono irregular; también calma la irritación, refina la textura y apoya la barrera de hidratación. Ingredientes claves: ácido kójico, cúrcuma, niacinamida y vitamina E.",
     "imagen": "img/skink/MEDICUBE60.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -5173,8 +5180,7 @@
         "nombre": "Cápsulas de escualano y ácido tióctico",
         "funcion": "Hidratan y apoyan la barrera"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "MEDICUBE19",
@@ -5260,7 +5266,8 @@
     "ficha": "img/fichas/MEDICUBE77.png",
     "video": "img/videos/Medicube77.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE65",
@@ -5356,7 +5363,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Esta mascarilla de gel será tu aliado ideal para disminuir visiblemente la apariencia de manchas oscuras e hiperpigmentación, incluyendo las que se encuentran en las capas más profundas de la piel. Ingredientes claves: Niacinamida, cúrcuma, retinol, ceramida, colágeno.",
     "imagen": "img/skink/MEDICUBE33.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5391,8 +5398,7 @@
         "nombre": "Niacinamida",
         "funcion": "Unifica el tono y suaviza la textura"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "MEDICUBE39",
@@ -5496,7 +5502,8 @@
     "ficha": "img/fichas/MEDICUBE79.png",
     "video": "img/videos/Medicube79.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE17",
@@ -5538,7 +5545,8 @@
     "ficha": "img/fichas/MEDICUBE22.png",
     "video": "img/videos/Medicube22.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE59",
@@ -5746,7 +5754,7 @@
     "categoria": "Sérum",
     "descripcion": "Ampolla antienvejecimiento enriquecida con PDRN de salmón, complejo de colágeno de salmón y péptidos mejora la elasticidad de la piel, atenúa las imperfecciones y reduce la pigmentación de melanina. La ampolla es hipoalergénica y segura para usar en pieles sensibles. Ingredientes claves: Ácido acrílico, extracto de cúrcuma, colágeno hidrolizado, péptidos.",
     "imagen": "img/skink/MEDICUBE18.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5776,8 +5784,7 @@
         "nombre": "Péptidos",
         "funcion": "Firmeza y elasticidad"
       }
-    ],
-    "oculto": true
+    ]
   },
   {
     "id": "MEDICUBE61",
@@ -5819,7 +5826,8 @@
       "Manchas e Hiperpigmentación"
     ],
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE50",
@@ -5941,7 +5949,7 @@
     "categoria": "Hidratación",
     "descripcion": "Una crema enriquecida con cápsulas de colágeno rosa que mejora el tono desigual de la piel y aumenta la luminosidad para pieles apagadas y flácidas. Las cápsulas mantienen los efectos reafirmantes e hidratantes del PDRN hasta que se absorben en la piel, logrando un brillo máximo. Ingredientes claves: Extracto de colágeno, aceite de moringa, extracto de salmón, ceramida.",
     "imagen": "img/skink/MEDICUBE21.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5951,8 +5959,7 @@
     "ficha": "img/fichas/MEDICUBE21.png",
     "video": "img/videos/MEDICUBE21.mp4",
     "mas_vendido": false,
-    "preventa": false,
-    "oculto": true
+    "preventa": false
   },
   {
     "id": "MEDICUBE20",
@@ -6270,7 +6277,8 @@
     "ficha": "img/fichas/MEDICUBE26.png",
     "video": "img/videos/Medicube26.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE27",
@@ -6281,7 +6289,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema iluminadora con ácido tranexámico, niacinamida, alpha-arbutina y glutatión. Unifica el tono, hidrata y mejora la textura desde el primer uso. No comedogénica y apta para piel sensible o con tendencia acneica. Ingredientes claves: Niacinamida, ácido tranexámico, pantenol, extracto de fresa, ceramida.",
     "imagen": "img/skink/MEDICUBE27.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -6292,8 +6300,7 @@
     "ficha": "img/fichas/MEDICUBE27.png",
     "video": "img/videos/Medicube27.mp4",
     "mas_vendido": false,
-    "preventa": false,
-    "oculto": true
+    "preventa": false
   },
   {
     "id": "MEDICUBE70",
@@ -6852,7 +6859,8 @@
       "Piel Sensible y Calmante"
     ],
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE96",
@@ -9228,7 +9236,8 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA20.jpg",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "DR-ALTHEA15",
@@ -9410,7 +9419,8 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA10.jpg",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "DR-ALTHEA13",
@@ -9454,7 +9464,8 @@
     "ficha": "img/fichas/DR-ALTHEA4.png",
     "video": "img/videos/DR-ALTHEA4.mp4",
     "mas_vendido": true,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "DR-ALTHEA26",
@@ -9540,7 +9551,8 @@
     ],
     "ficha": "img/fichas/DR-ALTHEA18.jpg",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "DR-ALTHEA19",
@@ -9637,7 +9649,8 @@
         "nombre": "Ceramidas",
         "funcion": "Fortalecen la barrera"
       }
-    ]
+    ],
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "DR-ALTHEA21",
@@ -9659,7 +9672,8 @@
     "ficha": "img/fichas/DR-ALTHEA21.png",
     "video": "img/videos/Dr-Althea21.mp4",
     "mas_vendido": true,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "DR-ALTHEA11",
@@ -11173,7 +11187,8 @@
         "funcion": "Ayudan a que el retinal penetre mejor"
       }
     ],
-    "advertencia": "Lleva vitamina A: úsalo solo de noche, empieza 2 o 3 noches por semana y usa protector solar al día siguiente. No se recomienda en embarazo ni lactancia."
+    "advertencia": "Lleva vitamina A: úsalo solo de noche, empieza 2 o 3 noches por semana y usa protector solar al día siguiente. No se recomienda en embarazo ni lactancia.",
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "CELI-02",
@@ -11194,7 +11209,8 @@
     ],
     "ficha": "img/fichas/CELI-02.png",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "CELI-03",
@@ -13695,7 +13711,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum reafirmante para rostro y cuello que ayuda a mejorar la apariencia de arrugas, la pérdida de firmeza, la textura áspera y el tono apagado. Fórmula ligera para uso mañana y noche, no comedogénica y sin colorantes artificiales; apta para todo tipo de piel. Ingredientes claves: NAD+, péptido EGF y colágeno.",
     "imagen": "img/skink/MEDICUBE107.webp",
-    "agotado": true,
+    "agotado": false,
     "nuevo": true,
     "tipos_piel": [
       "Anti-edad"
@@ -13703,8 +13719,7 @@
     "ficha": "img/fichas/MEDICUBE107.png",
     "video": "img/videos/MEDICUBE107.mp4",
     "mas_vendido": false,
-    "preventa": false,
-    "oculto": true
+    "preventa": false
   },
   {
     "id": "ROUND-LAB19",
@@ -13766,7 +13781,8 @@
     "video": "img/videos/Medicube112.mp4",
     "mas_vendido": false,
     "preventa": false,
-    "resumen": "Dispositivo facial 7 en 1 para poros, textura, firmeza y mejor absorción del skincare."
+    "resumen": "Dispositivo facial 7 en 1 para poros, textura, firmeza y mejor absorción del skincare.",
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "DR-ALTHEA29",
@@ -14167,7 +14183,8 @@
     "ficha": "img/fichas/MEDICUBE109.png",
     "video": "img/videos/Medicube109.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE133",
@@ -14604,7 +14621,8 @@
     ],
     "ficha": "img/fichas/MEDICUBE134.png",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "TOCOBO69",
@@ -14756,7 +14774,8 @@
     ],
     "ficha": "img/fichas/MEDICUBE120.png",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MOEV-07",
@@ -15056,7 +15075,8 @@
     ],
     "ficha": "img/fichas/MEDICUBE125.png",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto_desde": "2026-12-22T08:00:00-05:00"
   },
   {
     "id": "MEDICUBE122",
