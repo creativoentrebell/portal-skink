@@ -2583,7 +2583,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum ligero, no grasoso y no comedogénico que ayuda a atenuar las manchas que dejan las imperfecciones, suaviza la textura, calma la irritación, equilibra el exceso de grasa y previene los poros obstruidos, mientras hidrata. Para piel grasa, sensible o con tendencia al acné. Ingredientes claves: Ácido azelaico (10%), hialuronato de sodio, niacinamida, centella asiática, pantenol, escualano.",
     "imagen": "img/skink/ANUA2.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -2593,7 +2593,8 @@
     "ficha": "img/fichas/ANUA2.png",
     "video": "img/videos/Anua2.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto": true
   },
   {
     "id": "ANUA26",
@@ -4067,7 +4068,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel hecha de esencia solidificada, sin tela, que ayuda a equilibrar grasa e hidratación y a calmar la piel. Ideal para piel grasa, con tendencia acneica o enrojecimiento; no comedogénica. Se deja de 3 a 4 horas o toda la noche. Ingredientes claves: algas marinas (kelp) fermentadas 10%, agua de mar profundo y fermentado de galactomyces.",
     "imagen": "img/skink/BIODANCE4.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -4105,7 +4106,8 @@
         "nombre": "Alantoína",
         "funcion": "Calma la piel"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "BIODANCE5",
@@ -4116,7 +4118,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de hidrogel hecha de esencia solidificada, sin tela, enfocada en la regeneración y el antienvejecimiento, incluidas las líneas finas y la recuperación de la piel dañada. Se vuelve transparente a medida que la piel absorbe la esencia y se deja de 3 a 4 horas o toda la noche. Ingredientes claves: complejo de caviar (agua y extracto de caviar, extracto de hueva de salmón y PDRN), colágeno de bajo peso molecular y galactomyces.",
     "imagen": "img/skink/BIODANCE5.jpg",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -4147,7 +4149,8 @@
         "nombre": "PDRN y extracto de huevas de salmón",
         "funcion": "Ayudan a la renovación de la piel"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "MEDICUBE45",
@@ -4365,7 +4368,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum ligero de rápida absorción para piel grasa o mixta que ayuda a minimizar la apariencia de los poros, mejorar la textura irregular y equilibrar el exceso de grasa sin deshidratar. Uso mañana y noche. Ingredientes claves: niacinamida, extracto de flor de camelia y extractos botánicos.",
     "imagen": "img/skink/MEDICUBE1.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -4402,7 +4405,8 @@
         "nombre": "Extracto de canela",
         "funcion": "Ayuda a que la piel se vea saludable"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "MEDICUBE46",
@@ -5142,7 +5146,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum iluminador con microcápsulas que liberan escualano y ácido tióctico al masajearlo sobre la piel. Enfocado en manchas, hiperpigmentación, piel apagada y tono irregular; también calma la irritación, refina la textura y apoya la barrera de hidratación. Ingredientes claves: ácido kójico, cúrcuma, niacinamida y vitamina E.",
     "imagen": "img/skink/MEDICUBE60.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Hidratación Profunda",
@@ -5180,7 +5184,8 @@
         "nombre": "Cápsulas de escualano y ácido tióctico",
         "funcion": "Hidratan y apoyan la barrera"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "MEDICUBE19",
@@ -5363,7 +5368,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Esta mascarilla de gel será tu aliado ideal para disminuir visiblemente la apariencia de manchas oscuras e hiperpigmentación, incluyendo las que se encuentran en las capas más profundas de la piel. Ingredientes claves: Niacinamida, cúrcuma, retinol, ceramida, colágeno.",
     "imagen": "img/skink/MEDICUBE33.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5398,7 +5403,8 @@
         "nombre": "Niacinamida",
         "funcion": "Unifica el tono y suaviza la textura"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "MEDICUBE39",
@@ -5754,7 +5760,7 @@
     "categoria": "Sérum",
     "descripcion": "Ampolla antienvejecimiento enriquecida con PDRN de salmón, complejo de colágeno de salmón y péptidos mejora la elasticidad de la piel, atenúa las imperfecciones y reduce la pigmentación de melanina. La ampolla es hipoalergénica y segura para usar en pieles sensibles. Ingredientes claves: Ácido acrílico, extracto de cúrcuma, colágeno hidrolizado, péptidos.",
     "imagen": "img/skink/MEDICUBE18.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5784,7 +5790,8 @@
         "nombre": "Péptidos",
         "funcion": "Firmeza y elasticidad"
       }
-    ]
+    ],
+    "oculto": true
   },
   {
     "id": "MEDICUBE61",
@@ -5949,7 +5956,7 @@
     "categoria": "Hidratación",
     "descripcion": "Una crema enriquecida con cápsulas de colágeno rosa que mejora el tono desigual de la piel y aumenta la luminosidad para pieles apagadas y flácidas. Las cápsulas mantienen los efectos reafirmantes e hidratantes del PDRN hasta que se absorben en la piel, logrando un brillo máximo. Ingredientes claves: Extracto de colágeno, aceite de moringa, extracto de salmón, ceramida.",
     "imagen": "img/skink/MEDICUBE21.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -5959,7 +5966,8 @@
     "ficha": "img/fichas/MEDICUBE21.png",
     "video": "img/videos/MEDICUBE21.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto": true
   },
   {
     "id": "MEDICUBE20",
@@ -6156,7 +6164,7 @@
     "categoria": "Mascarillas",
     "descripcion": "Mascarilla de gel tipo gelatina que pasa de rosada a transparente a medida que la piel la absorbe. Ayuda con la elasticidad, la hidratación y la luminosidad, y calma la irritación. Se puede usar de noche o de día. Ingredientes claves: PDRN de salmón, colágeno hidrolizado, niacinamida, péptidos, adenosina, pantenol.",
     "imagen": "img/skink/MEDICUBE16.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Anti-edad",
@@ -6289,7 +6297,7 @@
     "categoria": "Hidratación",
     "descripcion": "Crema iluminadora con ácido tranexámico, niacinamida, alpha-arbutina y glutatión. Unifica el tono, hidrata y mejora la textura desde el primer uso. No comedogénica y apta para piel sensible o con tendencia acneica. Ingredientes claves: Niacinamida, ácido tranexámico, pantenol, extracto de fresa, ceramida.",
     "imagen": "img/skink/MEDICUBE27.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -6300,7 +6308,8 @@
     "ficha": "img/fichas/MEDICUBE27.png",
     "video": "img/videos/Medicube27.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto": true
   },
   {
     "id": "MEDICUBE70",
@@ -6891,7 +6900,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum diario que refina los poros y equilibra la grasa. Ayuda con poros dilatados, exceso de sebo, textura áspera y pérdida de firmeza alrededor de los poros. Textura ligera y acuosa, de rápida absorción, que deja una base no pegajosa para el maquillaje. Ingredientes claves: complejo de péptidos, ácidos AHA, BHA y PHA, niacinamida, retinal y bakuchiol.",
     "imagen": "img/skink/MEDICUBE97.jpg",
-    "agotado": true,
+    "agotado": false,
     "nuevo": false,
     "tipos_piel": [
       "Acné",
@@ -6982,7 +6991,7 @@
     "categoria": "Capilar",
     "descripcion": "Bruma perfumada para cabello y cuerpo con aroma gourmand de vainilla cremosa, coco y pistacho, sobre un fondo de caramelo y sándalo. Refresca, hidrata y suaviza piel y cabello sin dejar residuo pegajoso ni graso. Ingredientes claves: Ácido kójico, niacinamida, 7 tipos de ácido hialurónico.",
     "imagen": "img/skink/MEDICUBE106.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Capilar"
@@ -7250,7 +7259,7 @@
     "categoria": "Tónico",
     "descripcion": "Tónico de doble acción formulado con extractos de manzana, papaya, uva y durazno, y un derivado estable y poco irritante de vitamina C, para una piel radiante, luminosa, flexible y juvenil. Ingredientes claves: Extracto de centella asiática, niacinamida, pantenol, extracto de fruta.",
     "imagen": "img/skink/SKIN1004-20.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Contorno de Ojos",
@@ -8164,7 +8173,7 @@
     "categoria": "Protección Solar",
     "descripcion": "Protector solar físico de uso diario SPF30 PA++++ a base de óxido de zinc no nano, pensado para piel sensible. Su fórmula ligera se extiende sin dejar rastro blanco y calma la piel mientras apoya su barrera protectora. Ingredientes claves: óxido de zinc y extracto de centella asiática.",
     "imagen": "img/skink/SKIN1004-35.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": false,
     "tipos_piel": [
       "Manchas e Hiperpigmentación",
@@ -13711,7 +13720,7 @@
     "categoria": "Sérum",
     "descripcion": "Sérum reafirmante para rostro y cuello que ayuda a mejorar la apariencia de arrugas, la pérdida de firmeza, la textura áspera y el tono apagado. Fórmula ligera para uso mañana y noche, no comedogénica y sin colorantes artificiales; apta para todo tipo de piel. Ingredientes claves: NAD+, péptido EGF y colágeno.",
     "imagen": "img/skink/MEDICUBE107.webp",
-    "agotado": false,
+    "agotado": true,
     "nuevo": true,
     "tipos_piel": [
       "Anti-edad"
@@ -13719,7 +13728,8 @@
     "ficha": "img/fichas/MEDICUBE107.png",
     "video": "img/videos/MEDICUBE107.mp4",
     "mas_vendido": false,
-    "preventa": false
+    "preventa": false,
+    "oculto": true
   },
   {
     "id": "ROUND-LAB19",
